@@ -5,7 +5,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/wynx1123/ai-welfare-hub?style=social)](https://github.com/wynx1123/ai-welfare-hub/stargazers)
 [![Live Status](https://img.shields.io/badge/%E6%8E%A2%E6%B4%BB-%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0-brightgreen)](https://wynx1123.github.io/ai-welfare-hub/)
 
-> 数据快照：2026-11-28 00:57 UTC，由 GitHub Actions 自动抓取更新。
+> 数据快照：2026-11-28 23:14 UTC，由 GitHub Actions 自动抓取更新。
 
 **当前收录 59 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$4108.50**；它不是无条件到账金额，也不代表可提现现金。
 
@@ -47,7 +47,7 @@
 | [DeadlySignal API](https://myapi.creitingameplays.com/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 80 |
 | [莱斯超级API](https://laisiai.tw.cpolar.io/register) | 🔴 离线 | — | — | — | openai / anthropic | — |
 | [Future Hub](https://api.futureppo.top/register) | 🟢 在线 | ~$20 | 每日签到 $20 | ✅ $20 | openai / anthropic | 59 |
-| [Liminality](https://beizhi.dedyn.io/register) | 🟢 在线 | ~100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | 14 |
+| [Liminality](https://beizhi.dedyn.io/register) | 🟢 在线 | ~100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | 31 |
 | [初叶 Furry API](https://ai.chuyel.top/sign-up) | 🟢 在线 | ~10 积分 | 每日签到 10 积分 | ✅ 10 积分 | openai / anthropic | 80 |
 | [KiosAPI](https://kiosapi.com/sign-up) | 🟢 在线 | — | — | ❌ | openai / anthropic | — |
 | [君の公益](https://muyuan.do/) | 🟢 在线 | — | — | — | openai | — |
@@ -56,7 +56,7 @@
 | [bmapi 公益站](https://bmapi.020212.xyz/) | 🟢 在线 | 100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | — |
 | [Grox](https://www.mcgrox.top/register) | 🟢 在线 | ~$100 | 注册赠送 $100 | — | openai | — |
 | [启源星](https://chuan.sylu.cc/register) | 🟢 在线 | $100 | 邀请奖励 $50 + 每日签到 $50 | ✅ $50 | openai / anthropic | 1 |
-| [哈基猫API](https://hjmapi.923578.xyz/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 35 |
+| [哈基猫API](https://hjmapi.923578.xyz/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 14 |
 | [黑与白公益站](https://ai.hybgzs.com/) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [年华 API](https://newapi.makelove.cloud/register) | 🔴 离线 | $2 | 每日签到 $2 | ✅ $2 | openai / anthropic | — |
 | [小欢公益站](https://free-llm.cups.moe) | 🟢 在线 | — | — | — | — | — |
@@ -64,7 +64,7 @@
 | [橘子API](https://api.juziai.cc/register) | 🟢 在线 | $50 | 注册赠送 $50 | ✅ 金额待确认 | openai / anthropic | 80 |
 | [薄荷公益站](https://x666.me/) | 🟢 在线 | $50 | 注册赠送 $25 + 邀请奖励 $25 | ❌ | openai / anthropic | 6 |
 | [小米 MiMo 公益站](https://fufu.iqach.top/) | 🔴 离线 | — | — | — | openai / anthropic | — |
-| [xxzl 公益站](https://ai.1tim.com/register) | 🟢 在线 | $3 | 每日签到 $3 | ✅ $3 | openai / anthropic | 8 |
+| [xxzl 公益站](https://ai.1tim.com/register) | 🟢 在线 | $3 | 每日签到 $3 | ✅ $3 | openai / anthropic | 6 |
 | [88888 AI](https://88888.qzz.io/) | 🟢 在线 | $100 | 注册赠送 $100 | — | openai | — |
 | [ShareLLM](https://sharellm.net/register) | 🟢 在线 | ~$120 | 注册赠送 $120 | ❌ | openai / anthropic | — |
 | [Ultra Router](https://ultrarouter.org/register) | 🟢 在线 | ~$28 | 每日签到 $28 | ✅ $28 | openai / anthropic | 2 |
@@ -80,7 +80,7 @@
 | [HLOOL API](https://api.hlool.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 23 |
 | [Huainova](https://ai.huaibao.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 0 |
 | [BudsAI](https://apichat.budsin.dev/register) | 🟢 在线 | ~$19 | 注册赠送 $15 + 每日签到 $4 | ✅ $4 | openai / anthropic | 53 |
-| [Moyuu AI 公益站](https://moyuu.cc/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 55 |
+| [Moyuu AI 公益站](https://moyuu.cc/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 58 |
 | [GGBOOM 公益站](https://ai.qaq.al/) | 🟢 在线 | — | — | — | — | — |
 | [NovAI](https://aiapi-pro.com/register) | 🟢 在线 | $2 | 注册赠送 $2 + 邀请奖励 $0 + 每日签到 $0 | ✅ $0 | openai | — |
 
