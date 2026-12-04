@@ -2479,6 +2479,48 @@
         "免费额度源自上游智谱，随时可能调整"
       ],
       "community": []
-    }
+  },
+  {
+    "id": "opencsg",
+    "name": "OpenCSG",
+    "subtitle": "大模型开源社区与企业 AI 平台 · OpenAI 兼容模型 API",
+    "category": "api",
+    "services": [
+      "api"
+    ],
+    "tags": [
+      "api",
+      "openai-compatible",
+      "deepseek"
+    ],
+    "endpoints": {
+      "openai": "https://opencsg.com/aigateway/v1"
+    },
+    "icon": "https://opencsg.com/images/OpenCSG_logo.svg",
+    "homeUrl": "https://opencsg.com",
+    "signupUrl": "https://opencsg.com",
+    "docsUrl": "https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart",
+    "supportsClaudeCode": false,
+    "supportsCodex": false,
+    "supportsCursor": false,
+    "supportsGeminiCli": false,
+    "supportsOpenCode": false,
+    "supportsOtherTools": true,
+    "requiresVpn": false,
+    "needsInviteCode": false,
+    "highlights": [
+      "OpenAI 兼容 API：https://opencsg.com/aigateway/v1，额度可用于 API 调用",
+      "注册并完成实名认证送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅（原价 39 元），注册福利长期有效",
+      "盐城黑客松报名（2026/12/3–2027/1/8）再送 20 元 TOKEN 券，邀请 20 元/人；TOKEN 券有效期 3 个月",
+      "deepseek-v4.1-flash-1017：多位群友实测反馈表现突出，欢迎自行测试对比"
+    ],
+    "caveats": [
+      "TOKEN 券为活动福利，有效期 3 个月，请以官网规则为准",
+      "需注册并完成实名认证"
+    ],
+    "modelsNote": "模型众多，详见官方文档；未逐一核实完整模型清单",
+    "verified": false,
+    "notes": "OpenAI-compatible API; docs: https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart"
+  }
   ]
 }
