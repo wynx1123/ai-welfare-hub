@@ -1,13 +1,15 @@
 # AI 公益站导航 · Claude Code / Codex 免费额度聚合
 
+[简体中文](README.md) | [English](README.en.md)
+
 > 公益站 + New API 中转站合集：注册送额度、每日签到、免费调 Claude / GPT / Gemini，自动探活实时更新
 
 [![GitHub Stars](https://img.shields.io/github/stars/wynx1123/ai-welfare-hub?style=social)](https://github.com/wynx1123/ai-welfare-hub/stargazers)
 [![Live Status](https://img.shields.io/badge/%E6%8E%A2%E6%B4%BB-%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0-brightgreen)](https://wynx1123.github.io/ai-welfare-hub/)
 
-> 数据快照：2026-12-03 19:13 UTC，由 GitHub Actions 自动抓取更新。
+> 数据快照：2026-12-08 05:57 UTC，由 GitHub Actions 自动抓取更新。
 
-**当前收录 59 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$4108.50**；它不是无条件到账金额，也不代表可提现现金。
+**当前收录 60 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$4108.50**；它不是无条件到账金额，也不代表可提现现金。
 
 本项目面向正在寻找 Claude Code、Codex、Cursor、OpenAI 兼容接口或免费 API 体验额度的用户。站点每 24 小时自动探活，但“在线”只代表探测时入口或公开接口可访问，不保证注册、模型调用、余额发放和上游线路均正常。
 
@@ -27,9 +29,9 @@
 | [AgentRouter](https://agentrouter.org/register?aff=NARV) | 🟢 在线 | $175 | 注册赠送 $100 + 邀请奖励 $50 + 每日签到 $25 | ✅ $25 | anthropic / openai | — |
 | [Matrix](https://matrix.mzsjai.com/login) | 🟢 在线 | 600 积分 | 邀请奖励 600 积分 | — | — | — |
 | [肖恩Ai](https://free.supxh.xin/register?code=FKGTEA) | 🟢 在线 | ~7000 积分 | 注册赠送 5000 积分 + 每日签到 2000 积分 | ✅ 2000 积分 | — | — |
-| [SeekAI](https://seekai.cc/sign-up?aff=jVlv) | 🟢 在线 | — | — | — | — | — |
+| [SeekAI](https://seekai.cc/sign-up?aff=jVlv) | 🔴 离线 | — | — | — | — | — |
 | [NOFX](https://nofx.one/zh-CN/sign-in?ref=1B51CYR5) | 🟢 在线 | 30 积分 | 注册赠送 20 积分 + 邀请奖励 5 积分 + 每日签到 5 积分 | ✅ 5 积分 | — | — |
-| [维云](https://vsllm.com/register?aff=Aci9) | 🟢 在线 | — | — | ✅ 金额待确认 | anthropic / openai | 66 |
+| [维云](https://vsllm.com/register?aff=Aci9) | 🟢 在线 | — | — | ✅ 金额待确认 | anthropic / openai | 68 |
 | [DoCode](https://docode.cc/register?aff=7bWb) | 🟢 在线 | ~$360 | 注册赠送 $300 + 邀请奖励 $60 | ❌ | anthropic / openai | — |
 | [TrueSOTA](https://true-sota.com/register?aff=8DTJUTUBJNE3) | 🟢 在线 | $20 | 注册赠送 $0 + 邀请奖励 $20 + 每日签到 $0 | ✅ $0 | openai | — |
 | [幻城网安](https://api.hcnsec.cn/sign-up?aff=zDqY) | 🟢 在线 | — | — | ✅ 金额待确认 | anthropic / openai | — |
@@ -39,24 +41,24 @@
 | [Conduit](https://t.me/conduitoff_bot?start=ref_6939669896) | 🔴 离线 | $500 | 注册赠送 $500 | — | openai / anthropic | — |
 | [Arena Hero](https://app.arenahero.io/arena) | 🟢 在线 | — | — | — | — | — |
 | [LiveLove AI](https://livelove.dev/register) | 🟢 在线 | $1 | 注册赠送 $1 | — | openai / anthropic | — |
-| [大白饭公益站](https://newapi.hkkkj.qzz.io/sign-up) | 🟢 在线 | $3 | 注册赠送 $2 + 每日签到 $1 | ✅ $1 | openai / anthropic | 42 |
+| [大白饭公益站](https://newapi.hkkkj.qzz.io/sign-up) | 🟢 在线 | $3 | 注册赠送 $2 + 每日签到 $1 | ✅ $1 | openai / anthropic | 7 |
 | [Tokeness](https://tokeness.ai/sign-up) | 🟢 在线 | ~$0.50 | 每日签到 $0.50 | ✅ $0.50 | openai / anthropic | 54 |
 | [iamhc 公益站](https://api.iamhc.cn/) | 🟢 在线 | ~$2000 | 注册赠送 $2000 | — | openai | — |
 | [星见雅 API](https://new.xinjianya.top/sign-up) | 🟢 在线 | ~$20 | 注册赠送 $20 | ✅ 金额待确认 | openai / anthropic | 21 |
 | [白嫖福利站](https://ai.baipiao.co/) | 🟢 在线 | — | — | — | — | — |
 | [DeadlySignal API](https://myapi.creitingameplays.com/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 80 |
 | [莱斯超级API](https://laisiai.tw.cpolar.io/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
-| [Future Hub](https://api.futureppo.top/register) | 🟢 在线 | ~$20 | 每日签到 $20 | ✅ $20 | openai / anthropic | 57 |
-| [Liminality](https://beizhi.dedyn.io/register) | 🟢 在线 | ~100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | 31 |
-| [初叶 Furry API](https://ai.chuyel.top/sign-up) | 🔴 离线 | ~10 积分 | 每日签到 10 积分 | ✅ 10 积分 | openai / anthropic | — |
+| [Future Hub](https://api.futureppo.top/register) | 🟢 在线 | ~$20 | 每日签到 $20 | ✅ $20 | openai / anthropic | 58 |
+| [Liminality](https://beizhi.dedyn.io/register) | 🟢 在线 | ~100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | 44 |
+| [初叶 Furry API](https://ai.chuyel.top/sign-up) | 🟢 在线 | ~10 积分 | 每日签到 10 积分 | ✅ 10 积分 | openai / anthropic | — |
 | [KiosAPI](https://kiosapi.com/sign-up) | 🟢 在线 | — | — | ❌ | openai / anthropic | — |
 | [君の公益](https://muyuan.do/) | 🟢 在线 | — | — | — | openai | — |
 | [S3AI API](https://ai.furry.vg/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 80 |
 | [免费 ChatGPT API](https://free.v36.cm/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [bmapi 公益站](https://bmapi.020212.xyz/) | 🟢 在线 | 100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | — |
 | [Grox](https://www.mcgrox.top/register) | 🟢 在线 | ~$100 | 注册赠送 $100 | — | openai | — |
-| [启源星](https://chuan.sylu.cc/register) | 🟢 在线 | $100 | 邀请奖励 $50 + 每日签到 $50 | ✅ $50 | openai / anthropic | 3 |
-| [哈基猫API](https://hjmapi.923578.xyz/register) | 🔴 离线 | — | — | ✅ 金额待确认 | openai / anthropic | 13 |
+| [启源星](https://chuan.sylu.cc/register) | 🟢 在线 | $100 | 邀请奖励 $50 + 每日签到 $50 | ✅ $50 | openai / anthropic | 7 |
+| [哈基猫API](https://hjmapi.923578.xyz/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [黑与白公益站](https://ai.hybgzs.com/) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [年华 API](https://newapi.makelove.cloud/register) | 🔴 离线 | $2 | 每日签到 $2 | ✅ $2 | openai / anthropic | — |
 | [小欢公益站](https://free-llm.cups.moe) | 🟢 在线 | — | — | — | — | — |
@@ -64,10 +66,10 @@
 | [橘子API](https://api.juziai.cc/register) | 🟢 在线 | $50 | 注册赠送 $50 | ✅ 金额待确认 | openai / anthropic | 80 |
 | [薄荷公益站](https://x666.me/) | 🟢 在线 | $50 | 注册赠送 $25 + 邀请奖励 $25 | ❌ | openai / anthropic | 6 |
 | [小米 MiMo 公益站](https://fufu.iqach.top/) | 🔴 离线 | — | — | — | openai / anthropic | — |
-| [xxzl 公益站](https://ai.1tim.com/register) | 🟢 在线 | $3 | 每日签到 $3 | ✅ $3 | openai / anthropic | 4 |
+| [xxzl 公益站](https://ai.1tim.com/register) | 🔴 离线 | $3 | 每日签到 $3 | ✅ $3 | openai / anthropic | — |
 | [88888 AI](https://88888.qzz.io/) | 🟢 在线 | $100 | 注册赠送 $100 | — | openai | — |
 | [ShareLLM](https://sharellm.net/register) | 🟢 在线 | ~$120 | 注册赠送 $120 | ❌ | openai / anthropic | 80 |
-| [Ultra Router](https://ultrarouter.org/register) | 🟢 在线 | ~$28 | 每日签到 $28 | ✅ $28 | openai / anthropic | 0 |
+| [Ultra Router](https://ultrarouter.org/register) | 🟢 在线 | ~$28 | 每日签到 $28 | ✅ $28 | openai / anthropic | 2 |
 | [熊猫API](https://api520.pro/register) | 🟢 在线 | ~$200 | 注册赠送 $200 | ❌ | openai / anthropic | 80 |
 | [DGB 公益站](https://freeapi.dgbmc.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 6 |
 | [V-API 公益站](https://v-api.de5.net/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | — |
@@ -75,14 +77,15 @@
 | [api456 公益站](https://api456.me/register) | 🟢 在线 | 20 积分 | 注册赠送 20 积分 | ✅ 金额待确认 | openai / anthropic | 37 |
 | [100xLabs](https://sub.100xlabs.space/) | 🔴 离线 | $200 | 每日签到 $200 | ✅ $200 | anthropic | — |
 | [露娜](https://freeapi.site/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
-| [词元枢阁 Token Nexus](https://api.aisz.mom/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 29 |
+| [词元枢阁 Token Nexus](https://api.aisz.mom/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 28 |
 | [cheap](https://api.cheapcodex.online/register) | 🟢 在线 | $20 | 注册赠送 $20 | — | openai | — |
 | [HLOOL API](https://api.hlool.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 23 |
 | [Huainova](https://ai.huaibao.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 0 |
-| [BudsAI](https://apichat.budsin.dev/register) | 🟢 在线 | ~$19 | 注册赠送 $15 + 每日签到 $4 | ✅ $4 | openai / anthropic | 9 |
-| [Moyuu AI 公益站](https://moyuu.cc/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 55 |
+| [BudsAI](https://apichat.budsin.dev/register) | 🔴 离线 | ~$19 | 注册赠送 $15 + 每日签到 $4 | ✅ $4 | openai / anthropic | — |
+| [Moyuu AI 公益站](https://moyuu.cc/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 56 |
 | [GGBOOM 公益站](https://ai.qaq.al/) | 🟢 在线 | — | — | — | — | — |
 | [NovAI](https://aiapi-pro.com/register) | 🟢 在线 | $2 | 注册赠送 $2 + 邀请奖励 $0 + 每日签到 $0 | ✅ $0 | openai | — |
+| [Impact Relay](https://impact-relay.com/sign-up) | ⚪ 未知 | — | — | — | openai / anthropic | — |
 
 ## 🎮 Arena Hero：用 Core 资源兑换公益站注册码
 
@@ -156,6 +159,7 @@ Arena Hero 不是 AI 额度站，而是持续运行的网格世界 AI Agent 游�
 | [Moyuu AI 公益站](https://moyuu.cc/register) | Moyuu 公益站 · 赠送以控制台实际为准，面板每日更新 |
 | [GGBOOM 公益站](https://ai.qaq.al/) | Codex 系免费网关 · sign.qaq.al 过 PoW 签到领分发余额 |
 | [NovAI](https://aiapi-pro.com/register) | 国产模型聚合网关：109 个模型一个兼容端点；5 个免费模型转发智谱 Flash 额度 |
+| [Impact Relay](https://impact-relay.com/sign-up) | 多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型 |
 
 ## 📖 各站政策详解
 
@@ -2706,6 +2710,56 @@ NovAI 是国产模型聚合网关：109 个模型一个兼容端点；5 个免�
 **入口**：[注册入口](https://aiapi-pro.com/register) · [站点首页](https://aiapi-pro.com) · [文档](https://aiapi-pro.com/docs)
 
 
+---
+
+### 60. Impact Relay
+
+> 多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型
+
+**白嫖式摘要**
+
+Impact Relay 是多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型。模型目录里有 7 个定价为 0 的语言模型：qwen3.8-27b-free、gemma-4-26b-free、nemotron-3.5-super-vl-free、beam-1-free、deepseek-v4.1-flash-free、mimo-v2.6-flash-free、hy4-flash-free；Embeddings 免费，余额为 0 也可调用，每个 Key 每分钟 120 次（见官方文档）。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：免费模型共享容量，用满时返回 503 server_is_overloaded 并带 Retry-After；2026-12-06（UTC）实测 7 个免费模型中只有 1 个当场返回结果，其余为 503 或暂不可用。
+
+**服务与特点**
+
+- 模型目录里有 7 个定价为 0 的语言模型：qwen3.8-27b-free、gemma-4-26b-free、nemotron-3.5-super-vl-free、beam-1-free、deepseek-v4.1-flash-free、mimo-v2.6-flash-free、hy4-flash-free
+- Embeddings 免费，余额为 0 也可调用，每个 Key 每分钟 120 次（见官方文档）
+- 同一把 Key 支持 OpenAI、Anthropic、Gemini 三种请求格式；GPT / Claude / Gemini / Grok 等付费模型按 token 从余额扣费
+- GET /v1/models 无需 Key 即可查看公开目录与逐模型价格
+
+**注册与领取政策**
+
+- 注册方式：邮箱 + 密码
+- 注册不赠送额度；付费模型需先充值（银行卡、俄罗斯 SBP 或加密货币）
+
+**免费额度与续领政策**
+
+- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
+
+仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
+
+**接口、模型与接入政策**
+
+- **openai**：`https://api.impact-relay.com/v1`
+- **anthropic**：`https://api.impact-relay.com`
+- 公开目录（GET https://api.impact-relay.com/v1/models）共 49 个条目（含 auto 与 2 个预设），其中 7 个以 -free 结尾、owned_by 为 free、输入输出单价均为 0；其余模型按每百万 token 计价，不属于免费范围。
+
+**限制与风险提示**
+
+- 免费模型共享容量，用满时返回 503 server_is_overloaded 并带 Retry-After；2026-12-06（UTC）实测 7 个免费模型中只有 1 个当场返回结果，其余为 503 或暂不可用
+- 没有注册赠金和每日签到，免费的只有上述 -free 模型和 Embeddings
+- GPT / Claude / Gemini / Grok 等模型均为付费，余额不足时返回 402
+- 免费模型清单可能调整，以 /v1/models 当下返回为准
+
+**入口**：[注册入口](https://impact-relay.com/sign-up) · [站点首页](https://impact-relay.com) · [文档](https://impact-relay.com/docs)
+
+
+**官方社区与联系**
+
+- Telegram 频道: https://t.me/impact_relay
+- Telegram 客服: https://t.me/impact_sup
+- 邮箱: support@impact-relay.com
+
 ## 🏢 官方免费 API（公益站之外的保底方案）
 
 公益站随时可能关停或改规则，各家平台的**官方免费层**是更稳的保底：注册即用、长期有效、不经过第三方中转。数据整理自 [itsfree.ai](https://itsfree.ai/)（@midudev 出品的官方免费 API 目录，完整目录含 25 家 provider / 463 个免费模型 / 9 种本地运行时）。
@@ -2738,7 +2792,7 @@ NovAI 是国产模型聚合网关：109 个模型一个兼容端点；5 个免�
 | `data/live.json` | 自动抓取的实时快照（在线状态/延迟/模型/签到开关） |
 | `scripts/validate.mjs` | 数据校验（URL 合法性、字段完整性、防重复） |
 | `scripts/refresh.mjs` | 抓取各站公开接口生成 live.json，失败沿用旧快照 |
-| `scripts/build.mjs` | 生成 README.md 与 docs/index.html 静态页 |
+| `scripts/build.mjs` | 生成 README.md、README.en.md 与 docs/index.html 静态页 |
 | `scripts/check.mjs` | 链接健康检查，失效即报警 |
 | `scripts/lib/fetchGuard.mjs` | 出站请求安全层（协议白名单 + 拒绝内网/环回/保留地址） |
 

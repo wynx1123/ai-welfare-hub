@@ -1,4 +1,4 @@
-// 从 data/sites.json + data/live.json 生成静态聚合页（docs/index.html）与 README.md。
+// 从 data/sites.json + data/live.json 生成静态聚合页与中英文 README。
 // 页面纯静态 + 原生 JS：搜索、标签筛选、排序都跑在浏览器里，无需任何前端框架与构建链。
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -247,6 +247,8 @@ ${moreLine}
 
   return `# ${data.meta.title}
 
+[简体中文](README.md) | [English](README.en.md)
+
 > ${data.meta.tagline}
 
 [![GitHub Stars](https://img.shields.io/github/stars/wynx1123/ai-welfare-hub?style=social)](https://github.com/wynx1123/ai-welfare-hub/stargazers)
@@ -294,7 +296,7 @@ ${freeApiSection}
 | \`data/live.json\` | 自动抓取的实时快照（在线状态/延迟/模型/签到开关） |
 | \`scripts/validate.mjs\` | 数据校验（URL 合法性、字段完整性、防重复） |
 | \`scripts/refresh.mjs\` | 抓取各站公开接口生成 live.json，失败沿用旧快照 |
-| \`scripts/build.mjs\` | 生成 README.md 与 docs/index.html 静态页 |
+| \`scripts/build.mjs\` | 生成 README.md、README.en.md 与 docs/index.html 静态页 |
 | \`scripts/check.mjs\` | 链接健康检查，失效即报警 |
 | \`scripts/lib/fetchGuard.mjs\` | 出站请求安全层（协议白名单 + 拒绝内网/环回/保留地址） |
 
@@ -349,6 +351,115 @@ ${freeApiSection}
 ---
 
 MIT License
+`;
+}
+
+// ---------- English README ----------
+function readmeSiteRowEn(site) {
+  const lv = liveById.get(site.id) ?? {};
+  const c = site.credits ?? {};
+  const status = lv.online === true ? '🟢 Reachable' : lv.online === false ? '🔴 Unreachable' : '⚪ Unknown';
+  const amount = (value) => value == null ? '—' : `${c.approx ? '~' : ''}${fmtAmount(value, c.unit).replace(' 积分', ' points')}`;
+  const checkin = c.dailyCheckin != null
+    ? amount(c.dailyCheckin)
+    : lv.checkinEnabled === true ? 'Amount unconfirmed' : lv.checkinEnabled === false ? 'Not enabled' : '—';
+  const protocols = Object.entries(site.endpoints ?? {}).filter(([, value]) => value).map(([name]) => name).join(' / ') || '—';
+  const name = site.name.replaceAll('|', '\\|').replaceAll('\n', ' ');
+  return `| [${name}](${site.signupUrl}) | ${status} | ${amount(c.signup)} | ${amount(c.invite)} | ${checkin} | ${amount(c.dailyQuota)} | ${protocols} |`;
+}
+
+function buildReadmeEn() {
+  const snapshot = generatedAt
+    ? `> Public-endpoint snapshot: ${generatedAt}. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.`
+    : '> No public-endpoint snapshot is available yet. Run npm run refresh to collect one.';
+  return `# AI Welfare Hub
+
+[简体中文](README.md) | [English](README.en.md)
+
+A community-maintained directory of AI API free credits, daily check-ins, and community-supported gateways for tools such as Claude Code, Codex, and Cursor.
+
+**[Browse the directory](${data.meta.pagesUrl || 'https://wynx1123.github.io/ai-welfare-hub/'})** · [Detailed provider policies in Chinese](README.md) · [Report a correction](${data.meta.repoUrl}/issues)
+
+The directory currently lists **${data.sites.length} services**. It aggregates public information; it does not provide API access or operate the listed services. Some entries are games, tools, or paid gateways with trial offers rather than general-purpose free API services.
+
+## What it does
+
+- Maintains provider links, recorded credit offers, supported API protocols, and registration requirements in one JSON source.
+- Probes public endpoints automatically every 24 hours and records reachability, response times, model lists, and check-in settings when available.
+- Builds a static site with search, tag filters, and sorting, plus both README files. No runtime dependencies or frontend framework are required.
+
+Provider names are kept in their original form. This English overview covers how to use and contribute to the directory; detailed per-provider notes and the website currently remain in Chinese. Check the provider's own documentation and current terms before registering.
+
+## Read the credit and status columns correctly
+
+- **Registration** is a recorded sign-up bonus. Account age, verification, region, or other eligibility conditions may apply.
+- **Referral** is conditional: it may require registering through an invitation link or inviting other users. It is not an unconditional registration bonus.
+- **Daily check-in** requires completing the provider's check-in process. It is separate from registration credit.
+- **Daily pool** is a recorded allowance that may reset or expire each day. It is listed separately and is not added to registration or referral credit.
+- **USD and points** are provider billing units, not withdrawable cash. Points are not converted to USD. A tilde (~) means approximate; a dash (—) means not recorded, not zero.
+- **Reachable** only means the homepage or a public endpoint responded during a probe. It does not establish that registration, credit delivery, authenticated model calls, or upstream capacity work. WAF challenges and maintenance can affect results.
+- **Referral disclosure:** some registration links include parameters such as aff, ref, code, or i. The registrant and repository maintainer may receive rewards. You can use a provider's homepage instead if you prefer, but referral-specific offers may then be unavailable.
+
+${snapshot}
+
+## Provider snapshot
+
+The amounts below are recorded offers, not promises of current availability. See the [Chinese README](README.md) and [source data](data/sites.json) for requirements, provider homepages, mirrors, and limitations.
+
+| Provider | Probe status | Registration | Referral | Daily check-in | Daily pool | Recorded protocols |
+|---|---|---|---|---|---|---|
+${data.sites.map(readmeSiteRowEn).join('\n')}
+
+## Use a listed service
+
+1. Open the provider's homepage and read its registration requirements, pricing, and privacy terms. Confirm the offer is still available.
+2. Register only if you meet those requirements, then create an API key in that provider's dashboard.
+3. Select the API protocol supported by both your client and that provider. An OpenAI-compatible base URL often ends in \`/v1\`; an Anthropic-compatible endpoint commonly uses the service root. These are conventions, not universal rules: copy the exact URL from the provider's documentation and avoid adding \`/v1\` twice.
+4. Choose a model listed by that provider and make a small test request. A model name or key from another provider may not work.
+
+For a 401 response, verify the API key, protocol, and base URL in the provider's dashboard. If credit is missing, review the offer's eligibility and referral conditions. This repository cannot issue credit or resolve a provider account problem.
+
+## Build and check locally
+
+Use **Node.js 18.17 or newer**. There are no packages to install.
+
+\`\`\`sh
+git clone ${data.meta.repoUrl}.git
+cd ai-welfare-hub
+npm run validate
+npm test
+npm run build
+\`\`\`
+
+The build uses the checked-in data and writes \`README.md\`, \`README.en.md\`, and \`docs/index.html\`. Open the HTML file in a browser to inspect the directory.
+
+To update public endpoint data, run \`npm run refresh\`, then rebuild. \`npm run check\` checks links. Both commands make network requests; \`npm run all\` runs validation, refresh, build, and link checking in sequence.
+
+| File | Purpose |
+|---|---|
+| \`data/sites.json\` | Canonical provider records, offers, links, and caveats |
+| \`data/live.json\` | Generated public-endpoint snapshots |
+| \`data/free-apis.json\` | Additional official free-tier references, when present |
+| \`scripts/build.mjs\` | Generates the static site and both README files |
+| \`scripts/validate.mjs\` | Checks provider data and URLs |
+| \`scripts/refresh.mjs\` | Probes public endpoints and preserves older data on failure |
+| \`scripts/lib/fetchGuard.mjs\` | Guards outbound request URLs and resolved addresses |
+
+## Contribute a service or correction
+
+1. Check existing issues and pull requests to avoid duplicate submissions.
+2. Edit \`data/sites.json\`. Use an existing record as a template, with a unique lowercase ID, name, subtitle, homepage and registration URLs, plus nonempty highlights and caveats.
+3. Describe registration conditions, referral benefits, credit units, expiration, and ongoing allowances separately. Link to public evidence; leave unverified amounts unspecified.
+4. Run \`npm run validate\`, \`npm test\`, and \`npm run build\`. For an intentional snapshot update, also run \`npm run refresh\` and \`npm run check\` and review the generated changes.
+5. Submit a focused pull request with the source links and the reason for the change.
+
+Both README files are generated. Make lasting documentation changes in \`scripts/build.mjs\`, and provider changes in \`data/sites.json\`, then rebuild.
+
+## Limits and privacy
+
+Listing does not imply affiliation or endorsement. Services can change their models, pricing, limits, eligibility rules, or availability at any time; the directory offers no SLA. Do not send production secrets, private data, or confidential code to a third-party gateway you have not evaluated.
+
+[MIT License](LICENSE)
 `;
 }
 
@@ -598,5 +709,6 @@ ${freeApiJson ? `<script id="free-api-data" type="application/json">${freeApiJso
 
 await mkdir(`${ROOT}/docs`, { recursive: true });
 await writeFile(`${ROOT}/README.md`, buildReadme(), 'utf8');
+await writeFile(`${ROOT}/README.en.md`, buildReadmeEn(), 'utf8');
 await writeFile(`${ROOT}/docs/index.html`, buildHtml(), 'utf8');
-console.log(`✓ build 完成：README.md + docs/index.html（${data.sites.length} 个站点${generatedAt ? '，快照 ' + generatedAt : '，无实时数据'}）`);
+console.log(`✓ build 完成：README.md + README.en.md + docs/index.html（${data.sites.length} 个站点${generatedAt ? '，快照 ' + generatedAt : '，无实时数据'}）`);

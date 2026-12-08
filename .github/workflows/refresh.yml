@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/live.json README.md docs/index.html
+          git add data/live.json README.md README.en.md docs/index.html
           git diff --cached --quiet && echo "无变化" || git commit -m "chore: auto refresh $(date -u +%F_%H:%M) UTC"
           git push
       - uses: actions/configure-pages@v5

@@ -2479,48 +2479,211 @@
         "免费额度源自上游智谱，随时可能调整"
       ],
       "community": []
-  },
-  {
-    "id": "opencsg",
-    "name": "OpenCSG",
-    "subtitle": "大模型开源社区与企业 AI 平台 · OpenAI 兼容模型 API",
-    "category": "api",
-    "services": [
-      "api"
-    ],
-    "tags": [
-      "api",
-      "openai-compatible",
-      "deepseek"
-    ],
-    "endpoints": {
-      "openai": "https://opencsg.com/aigateway/v1"
     },
-    "icon": "https://opencsg.com/images/OpenCSG_logo.svg",
-    "homeUrl": "https://opencsg.com",
-    "signupUrl": "https://opencsg.com",
-    "docsUrl": "https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart",
-    "supportsClaudeCode": false,
-    "supportsCodex": false,
-    "supportsCursor": false,
-    "supportsGeminiCli": false,
-    "supportsOpenCode": false,
-    "supportsOtherTools": true,
-    "requiresVpn": false,
-    "needsInviteCode": false,
-    "highlights": [
-      "OpenAI 兼容 API：https://opencsg.com/aigateway/v1，额度可用于 API 调用",
-      "注册并完成实名认证送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅（原价 39 元），注册福利长期有效",
-      "盐城黑客松报名（2026/12/3–2027/1/8）再送 20 元 TOKEN 券，邀请 20 元/人；TOKEN 券有效期 3 个月",
-      "deepseek-v4.1-flash-1017：多位群友实测反馈表现突出，欢迎自行测试对比"
-    ],
-    "caveats": [
-      "TOKEN 券为活动福利，有效期 3 个月，请以官网规则为准",
-      "需注册并完成实名认证"
-    ],
-    "modelsNote": "模型众多，详见官方文档；未逐一核实完整模型清单",
-    "verified": false,
-    "notes": "OpenAI-compatible API; docs: https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart"
-  }
+    {
+      "id": "impact-relay",
+      "name": "Impact Relay",
+      "subtitle": "多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型",
+      "recommended": false,
+      "signupUrl": "https://impact-relay.com/sign-up",
+      "homeUrl": "https://impact-relay.com",
+      "docsUrl": "https://impact-relay.com/docs",
+      "pricingApi": "https://api.impact-relay.com/v1/pricing/new-api",
+      "tags": [
+        "聚合网关",
+        "免费模型",
+        "无签到",
+        "OpenAI 兼容",
+        "Anthropic 兼容"
+      ],
+      "highlights": [
+        "模型目录里有 7 个定价为 0 的语言模型：qwen3.8-27b-free、gemma-4-26b-free、nemotron-3.5-super-vl-free、beam-1-free、deepseek-v4.1-flash-free、mimo-v2.6-flash-free、hy4-flash-free",
+        "Embeddings 免费，余额为 0 也可调用，每个 Key 每分钟 120 次（见官方文档）",
+        "同一把 Key 支持 OpenAI、Anthropic、Gemini 三种请求格式；GPT / Claude / Gemini / Grok 等付费模型按 token 从余额扣费",
+        "GET /v1/models 无需 Key 即可查看公开目录与逐模型价格"
+      ],
+      "endpoints": {
+        "openai": "https://api.impact-relay.com/v1",
+        "anthropic": "https://api.impact-relay.com"
+      },
+      "register": {
+        "methods": [
+          "邮箱 + 密码"
+        ],
+        "requirements": [
+          "注册不赠送额度；付费模型需先充值（银行卡、俄罗斯 SBP 或加密货币）"
+        ]
+      },
+      "modelsNote": "公开目录（GET https://api.impact-relay.com/v1/models）共 49 个条目（含 auto 与 2 个预设），其中 7 个以 -free 结尾、owned_by 为 free、输入输出单价均为 0；其余模型按每百万 token 计价，不属于免费范围。",
+      "caveats": [
+        "免费模型共享容量，用满时返回 503 server_is_overloaded 并带 Retry-After；2026-12-06（UTC）实测 7 个免费模型中只有 1 个当场返回结果，其余为 503 或暂不可用",
+        "没有注册赠金和每日签到，免费的只有上述 -free 模型和 Embeddings",
+        "GPT / Claude / Gemini / Grok 等模型均为付费，余额不足时返回 402",
+        "免费模型清单可能调整，以 /v1/models 当下返回为准"
+      ],
+      "community": [
+        "Telegram 频道: https://t.me/impact_relay",
+        "Telegram 客服: https://t.me/impact_sup",
+        "邮箱: support@impact-relay.com"
+      ]
+    },
+    {
+      "id": "xinghe-aikey",
+      "name": "星河AI-key",
+      "subtitle": "New API 中转站 · 注册送 ¥1 体验额度，一把钥匙接 8 家品牌 69 个模型",
+      "recommended": false,
+      "credits": {
+        "signup": 1,
+        "invite": null,
+        "dailyCheckin": null,
+        "approx": false
+      },
+      "signupUrl": "https://key.x-dun.com/register",
+      "homeUrl": "https://key.x-dun.com",
+      "docsUrl": null,
+      "statusApi": "https://key.x-dun.com/api/status",
+      "pricingApi": "https://key.x-dun.com/api/pricing",
+      "mirrors": [],
+      "tags": [
+        "New API",
+        "中转站",
+        "注册送额度",
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "注册即送 ¥1 体验额度，可直接调用站内模型试用",
+        "一把钥匙接 8 个品牌共 69 个模型：Claude / GPT / Gemini / Grok / DeepSeek / 通义千问 / 智谱 / MiniMax",
+        "人民币 1:1 充值、按人民币标价，倍率即折扣：Claude 约 4.35 折、GPT 约 3.3 折、其余约 7 折",
+        "价格与分组全部公开可查，定价接口 /api/pricing 无需登录即可读取"
+      ],
+      "endpoints": {
+        "openai": "https://key.x-dun.com/v1"
+      },
+      "register": {
+        "methods": [
+          "邮箱注册"
+        ],
+        "requirements": [
+          "注册需通过人机验证；注册成功后 ¥1 体验额度自动到账"
+        ]
+      },
+      "earnMore": [
+        "注册即送 ¥1 体验额度（一次性）"
+      ],
+      "caveats": [
+        "本站为商业中转站、非公益站：注册赠送为一次性 ¥1 体验额度，无每日签到、无长期免费模型",
+        "充值 1:1 人民币，支付宝最低充值 ¥40（站内公告口径）",
+        "不承诺 SLA，重要或敏感数据请勿上传"
+      ]
+    },
+    {
+      "id": "yisamaapi",
+      "name": "YisamaAPI",
+      "subtitle": "注册送 $1 站内额度，支持每日签到的按量计费中转",
+      "recommended": false,
+      "credits": {
+        "signup": 1,
+        "approx": false
+      },
+      "signupUrl": "https://api.yisama.asia/register",
+      "homeUrl": "https://api.yisama.asia/",
+      "statusApi": "https://api.yisama.asia/api/status",
+      "pricingApi": "https://api.yisama.asia/api/pricing",
+      "tags": [
+        "中转站",
+        "免费额度",
+        "每日签到",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "新用户注册赠送 1 美元站内额度，可用于试用",
+        "提供文本、图像和视频模型 API，公开定价，按模型和计费分组按量计费"
+      ],
+      "endpoints": {
+        "openai": "https://api.yisama.asia/v1"
+      },
+      "earnMore": [
+        "每日登录站内签到可领取额度，具体金额以签到页面为准"
+      ],
+      "caveats": [
+        "站点为按量付费的第三方中转，赠送额度不等于模型永久免费"
+      ]
+    },
+    {
+      "id": "beiluo-api",
+      "name": "北洛API",
+      "subtitle": "提供多模型 API 接入，注册用户可每日签到领取站内额度",
+      "recommended": false,
+      "homeUrl": "https://beiluoxi.xyz/",
+      "signupUrl": "https://beiluoxi.xyz/",
+      "docsUrl": "https://beiluoxi.xyz/help/_full.html",
+      "pricingApi": "https://beiluoxi.xyz/api/provider/pricing",
+      "tags": [
+        "每日签到",
+        "聚合网关",
+        "国产模型"
+      ],
+      "highlights": [
+        "通过 OpenAI 兼容接口访问 GPT、Claude、Gemini、Grok 和 DeepSeek 等模型",
+        "官网提供分组价目与客户端接入文档"
+      ],
+      "endpoints": {
+        "openai": "https://beiluoxi.xyz/v1",
+        "anthropic": "https://beiluoxi.xyz"
+      },
+      "earnMore": [
+        "登录后可在每日签到页领取小额站内余额。"
+      ],
+      "caveats": [
+        "常规 API 调用按模型和分组计费。"
+      ],
+      "community": []
+    },
+    {
+      "id": "opencsg",
+      "name": "OpenCSG",
+      "subtitle": "大模型开源社区与企业 AI 平台 · OpenAI 兼容模型 API",
+      "category": "api",
+      "services": [
+        "api"
+      ],
+      "tags": [
+        "api",
+        "openai-compatible",
+        "deepseek"
+      ],
+      "endpoints": {
+        "openai": "https://opencsg.com/aigateway/v1"
+      },
+      "icon": "https://opencsg.com/images/OpenCSG_logo.svg",
+      "homeUrl": "https://opencsg.com",
+      "signupUrl": "https://opencsg.com",
+      "docsUrl": "https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart",
+      "supportsClaudeCode": false,
+      "supportsCodex": false,
+      "supportsCursor": false,
+      "supportsGeminiCli": false,
+      "supportsOpenCode": false,
+      "supportsOtherTools": true,
+      "requiresVpn": false,
+      "needsInviteCode": false,
+      "highlights": [
+        "OpenAI 兼容 API：https://opencsg.com/aigateway/v1，额度可用于 API 调用",
+        "注册并完成实名认证送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅（原价 39 元），注册福利长期有效",
+        "盐城黑客松报名（2026/12/3–2027/1/8）再送 20 元 TOKEN 券，邀请 20 元/人；TOKEN 券有效期 3 个月",
+        "deepseek-v4.1-flash-1017：多位群友实测反馈表现突出，欢迎自行测试对比"
+      ],
+      "caveats": [
+        "TOKEN 券为活动福利，有效期 3 个月，请以官网规则为准",
+        "需注册并完成实名认证"
+      ],
+      "modelsNote": "模型众多，详见官方文档；未逐一核实完整模型清单",
+      "verified": false,
+      "notes": "OpenAI-compatible API; docs: https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart"
+    }
   ]
 }
