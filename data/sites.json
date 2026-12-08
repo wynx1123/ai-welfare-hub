@@ -2579,6 +2579,39 @@
         "充值 1:1 人民币，支付宝最低充值 ¥40（站内公告口径）",
         "不承诺 SLA，重要或敏感数据请勿上传"
       ]
+    },
+    {
+      "id": "yisamaapi",
+      "name": "YisamaAPI",
+      "subtitle": "注册送 $1 站内额度，支持每日签到的按量计费中转",
+      "recommended": false,
+      "credits": {
+        "signup": 1,
+        "approx": false
+      },
+      "signupUrl": "https://api.yisama.asia/register",
+      "homeUrl": "https://api.yisama.asia/",
+      "statusApi": "https://api.yisama.asia/api/status",
+      "pricingApi": "https://api.yisama.asia/api/pricing",
+      "tags": [
+        "中转站",
+        "免费额度",
+        "每日签到",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "新用户注册赠送 1 美元站内额度，可用于试用",
+        "提供文本、图像和视频模型 API，公开定价，按模型和计费分组按量计费"
+      ],
+      "endpoints": {
+        "openai": "https://api.yisama.asia/v1"
+      },
+      "earnMore": [
+        "每日登录站内签到可领取额度，具体金额以签到页面为准"
+      ],
+      "caveats": [
+        "站点为按量付费的第三方中转，赠送额度不等于模型永久免费"
+      ]
     }
   ]
 }
