@@ -3,6 +3,7 @@
 // /api/pricing（模型清单）。单站失败不影响整体：无旧快照则该站标 offline，有则沿用旧数据并标 stale。
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolveGuardedUrl, safeFetchJson } from './lib/fetchGuard.mjs';
+import { parseStatusResponse, mergeStale } from './lib/refreshSnapshot.mjs';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
@@ -15,36 +16,6 @@ const prev = await readFile(`${ROOT}/data/live.json`, 'utf8')
   .then((t) => JSON.parse(t))
   .catch(() => null);
 const prevById = new Map((prev?.sites ?? []).map((s) => [s.id, s]));
-
-// New API 系面板的登录方式映射：status 接口返回 oauth flag，这里翻成可读文案
-function mapLoginMethods(st) {
-  const m = [];
-  if (st?.github_oauth === true) m.push('GitHub OAuth');
-  if (st?.linuxdo_oauth === true) m.push('LinuxDO OAuth');
-  if (st?.oidc_enabled === true) m.push('OIDC');
-  if (st?.telegram_oauth === true) m.push('Telegram');
-  if (st?.email_verification === true) m.push('邮箱验证');
-  if (st?.password_register_enabled === true || st?.register_enabled === true) m.push('邮箱 + 密码');
-  return m;
-}
-
-function mapStatusApi(json) {
-  if (!json || typeof json !== 'object') return {};
-  const st = json.data ?? json;
-  return {
-    systemName: st.system_name ?? null,
-    version: st.version ?? null,
-    registerOpen: typeof st.register_enabled === 'boolean' ? st.register_enabled : null,
-    passwordRegister: typeof st.password_register_enabled === 'boolean' ? st.password_register_enabled : null,
-    checkinEnabled: typeof st.check_in_enabled === 'boolean' ? st.check_in_enabled : (typeof st.checkin_enabled === 'boolean' ? st.checkin_enabled : null),
-    topupEnabled: typeof st.top_up_enabled === 'boolean' ? st.top_up_enabled : (typeof st.topup_enabled === 'boolean' ? st.topup_enabled : null),
-    loginMethods: mapLoginMethods(st),
-    quotaPerUnit: typeof st.quota_per_unit === 'number' ? st.quota_per_unit : null,
-    announcements: Array.isArray(st.announcements)
-      ? st.announcements.slice(0, 3).map((a) => ({ id: a.id ?? null, date: a.created_at ? String(a.created_at).slice(0, 10) : null, text: String(a.content ?? a.text ?? '').slice(0, 300) }))
-      : [],
-  };
-}
 
 // pricing 接口按模型名过滤出主流 Coding 模型，避免快照爆炸
 const MODEL_KEEP = /claude|gpt-5|gpt-4|codex|glm|deepseek|gemini|grok|qwen|kimi|doubao|mini-max|minimax/i;
@@ -95,8 +66,8 @@ async function probeSite(site) {
 
   if (site.statusApi) {
     const r = await safeFetchJson(swapOrigin(site.statusApi), { timeoutMs: TIMEOUT_MS });
-    if (r.ok && r.json) { Object.assign(out, mapStatusApi(r.json)); out.apiOk = true; }
-    else if (r.status != null && r.status < 500) out.apiOk = true; // 在线但接口非公开 JSON
+    const status = parseStatusResponse(r);
+    if (status) { Object.assign(out, status); out.apiOk = true; }
   }
   if (site.pricingApi) {
     const r = await safeFetchJson(swapOrigin(site.pricingApi), { timeoutMs: TIMEOUT_MS });
@@ -107,22 +78,6 @@ async function probeSite(site) {
     out.mirrors.push({ label: m.label, online: rm.status != null && rm.status < 500, latencyMs: rm.ms });
   }
   return out;
-}
-
-// 抓取失败时沿用上次快照的对应字段，页面不会被刷空
-function mergeStale(prevSite, fresh) {
-  if (!prevSite) return { ...fresh, dataStale: false, staleFrom: null, staleFields: [] };
-  const staleFields = [];
-  const merged = { ...fresh };
-  if (!fresh.apiOk && prevSite.apiOk) {
-    for (const f of ['systemName', 'version', 'registerOpen', 'passwordRegister', 'checkinEnabled', 'loginMethods', 'topupEnabled', 'quotaPerUnit', 'announcements']) {
-      if (fresh[f] == null || (Array.isArray(fresh[f]) && !fresh[f].length)) { merged[f] = prevSite[f]; staleFields.push(f); }
-    }
-  }
-  if (!fresh.pricingOk && prevSite.pricingOk && !fresh.modelsCount) { merged.models = prevSite.models; merged.modelsCount = prevSite.modelsCount; staleFields.push('models'); }
-  merged.dataStale = staleFields.length > 0;
-  merged.staleFrom = merged.dataStale ? (prevSite.staleFrom ?? fresh.checkedAt) : null;
-  return merged;
 }
 
 async function runPool(items, worker) {
