@@ -2491,11 +2491,11 @@
         "dailyCheckin": null,
         "approx": false
       },
-      "signupUrl": "https://aikey.didichou.site/register",
-      "homeUrl": "https://aikey.didichou.site",
+      "signupUrl": "https://key.x-dun.com/register",
+      "homeUrl": "https://key.x-dun.com",
       "docsUrl": null,
-      "statusApi": "https://aikey.didichou.site/api/status",
-      "pricingApi": "https://aikey.didichou.site/api/pricing",
+      "statusApi": "https://key.x-dun.com/api/status",
+      "pricingApi": "https://key.x-dun.com/api/pricing",
       "mirrors": [],
       "tags": [
         "New API",
@@ -2514,7 +2514,7 @@
         "价格与分组全部公开可查，定价接口 /api/pricing 无需登录即可读取"
       ],
       "endpoints": {
-        "openai": "https://aikey.didichou.site/v1"
+        "openai": "https://key.x-dun.com/v1"
       },
       "register": {
         "methods": [
