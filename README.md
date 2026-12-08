@@ -7,9 +7,9 @@
 [![GitHub Stars](https://img.shields.io/github/stars/wynx1123/ai-welfare-hub?style=social)](https://github.com/wynx1123/ai-welfare-hub/stargazers)
 [![Live Status](https://img.shields.io/badge/%E6%8E%A2%E6%B4%BB-%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0-brightgreen)](https://wynx1123.github.io/ai-welfare-hub/)
 
-> 数据快照：2026-12-08 05:57 UTC，由 GitHub Actions 自动抓取更新。
+> 数据快照：2026-12-08 16:55 UTC，由 GitHub Actions 自动抓取更新。
 
-**当前收录 60 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$4108.50**；它不是无条件到账金额，也不代表可提现现金。
+**当前收录 56 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$1387.50**；它不是无条件到账金额，也不代表可提现现金。
 
 本项目面向正在寻找 Claude Code、Codex、Cursor、OpenAI 兼容接口或免费 API 体验额度的用户。站点每 24 小时自动探活，但“在线”只代表探测时入口或公开接口可访问，不保证注册、模型调用、余额发放和上游线路均正常。
 
@@ -29,7 +29,7 @@
 | [AgentRouter](https://agentrouter.org/register?aff=NARV) | 🟢 在线 | $175 | 注册赠送 $100 + 邀请奖励 $50 + 每日签到 $25 | ✅ $25 | anthropic / openai | — |
 | [Matrix](https://matrix.mzsjai.com/login) | 🟢 在线 | 600 积分 | 邀请奖励 600 积分 | — | — | — |
 | [肖恩Ai](https://free.supxh.xin/register?code=FKGTEA) | 🟢 在线 | ~7000 积分 | 注册赠送 5000 积分 + 每日签到 2000 积分 | ✅ 2000 积分 | — | — |
-| [SeekAI](https://seekai.cc/sign-up?aff=jVlv) | 🔴 离线 | — | — | — | — | — |
+| [SeekAI](https://seekai.cc/sign-up?aff=jVlv) | 🟢 在线 | — | — | — | — | — |
 | [NOFX](https://nofx.one/zh-CN/sign-in?ref=1B51CYR5) | 🟢 在线 | 30 积分 | 注册赠送 20 积分 + 邀请奖励 5 积分 + 每日签到 5 积分 | ✅ 5 积分 | — | — |
 | [维云](https://vsllm.com/register?aff=Aci9) | 🟢 在线 | — | — | ✅ 金额待确认 | anthropic / openai | 68 |
 | [DoCode](https://docode.cc/register?aff=7bWb) | 🟢 在线 | ~$360 | 注册赠送 $300 + 邀请奖励 $60 | ❌ | anthropic / openai | — |
@@ -38,18 +38,13 @@
 | [Vyce AI](https://vyceai.com/signup?ref=VYCE_HZ3N7M) | 🟢 在线 | ~$10 | 邀请奖励 $10 | — | openai | — |
 | [ChatAnywhere](https://chatanywhere.tech/) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [Long的AI](https://aaawinn.xyz/sign-up?aff=cspn) | 🟢 在线 | $5 | 注册赠送 $5 | ❌ | openai / anthropic | — |
-| [Conduit](https://t.me/conduitoff_bot?start=ref_6939669896) | 🔴 离线 | $500 | 注册赠送 $500 | — | openai / anthropic | — |
-| [Arena Hero](https://app.arenahero.io/arena) | 🟢 在线 | — | — | — | — | — |
 | [LiveLove AI](https://livelove.dev/register) | 🟢 在线 | $1 | 注册赠送 $1 | — | openai / anthropic | — |
-| [大白饭公益站](https://newapi.hkkkj.qzz.io/sign-up) | 🟢 在线 | $3 | 注册赠送 $2 + 每日签到 $1 | ✅ $1 | openai / anthropic | 7 |
 | [Tokeness](https://tokeness.ai/sign-up) | 🟢 在线 | ~$0.50 | 每日签到 $0.50 | ✅ $0.50 | openai / anthropic | 54 |
-| [iamhc 公益站](https://api.iamhc.cn/) | 🟢 在线 | ~$2000 | 注册赠送 $2000 | — | openai | — |
 | [星见雅 API](https://new.xinjianya.top/sign-up) | 🟢 在线 | ~$20 | 注册赠送 $20 | ✅ 金额待确认 | openai / anthropic | 21 |
 | [白嫖福利站](https://ai.baipiao.co/) | 🟢 在线 | — | — | — | — | — |
 | [DeadlySignal API](https://myapi.creitingameplays.com/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 80 |
-| [莱斯超级API](https://laisiai.tw.cpolar.io/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [Future Hub](https://api.futureppo.top/register) | 🟢 在线 | ~$20 | 每日签到 $20 | ✅ $20 | openai / anthropic | 58 |
-| [Liminality](https://beizhi.dedyn.io/register) | 🟢 在线 | ~100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | 44 |
+| [Liminality](https://beizhi.dedyn.io/register) | 🟢 在线 | ~100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | 45 |
 | [初叶 Furry API](https://ai.chuyel.top/sign-up) | 🟢 在线 | ~10 积分 | 每日签到 10 积分 | ✅ 10 积分 | openai / anthropic | — |
 | [KiosAPI](https://kiosapi.com/sign-up) | 🟢 在线 | — | — | ❌ | openai / anthropic | — |
 | [君の公益](https://muyuan.do/) | 🟢 在线 | — | — | — | openai | — |
@@ -58,15 +53,11 @@
 | [bmapi 公益站](https://bmapi.020212.xyz/) | 🟢 在线 | 100 积分 | 每日签到 100 积分 | ✅ 100 积分 | openai / anthropic | — |
 | [Grox](https://www.mcgrox.top/register) | 🟢 在线 | ~$100 | 注册赠送 $100 | — | openai | — |
 | [启源星](https://chuan.sylu.cc/register) | 🟢 在线 | $100 | 邀请奖励 $50 + 每日签到 $50 | ✅ $50 | openai / anthropic | 7 |
-| [哈基猫API](https://hjmapi.923578.xyz/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [黑与白公益站](https://ai.hybgzs.com/) | 🟢 在线 | — | — | — | openai / anthropic | — |
-| [年华 API](https://newapi.makelove.cloud/register) | 🔴 离线 | $2 | 每日签到 $2 | ✅ $2 | openai / anthropic | — |
 | [小欢公益站](https://free-llm.cups.moe) | 🟢 在线 | — | — | — | — | — |
 | [Lunora API](https://www.uselunora.com/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [橘子API](https://api.juziai.cc/register) | 🟢 在线 | $50 | 注册赠送 $50 | ✅ 金额待确认 | openai / anthropic | 80 |
 | [薄荷公益站](https://x666.me/) | 🟢 在线 | $50 | 注册赠送 $25 + 邀请奖励 $25 | ❌ | openai / anthropic | 6 |
-| [小米 MiMo 公益站](https://fufu.iqach.top/) | 🔴 离线 | — | — | — | openai / anthropic | — |
-| [xxzl 公益站](https://ai.1tim.com/register) | 🔴 离线 | $3 | 每日签到 $3 | ✅ $3 | openai / anthropic | — |
 | [88888 AI](https://88888.qzz.io/) | 🟢 在线 | $100 | 注册赠送 $100 | — | openai | — |
 | [ShareLLM](https://sharellm.net/register) | 🟢 在线 | ~$120 | 注册赠送 $120 | ❌ | openai / anthropic | 80 |
 | [Ultra Router](https://ultrarouter.org/register) | 🟢 在线 | ~$28 | 每日签到 $28 | ✅ $28 | openai / anthropic | 2 |
@@ -75,25 +66,22 @@
 | [V-API 公益站](https://v-api.de5.net/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | — |
 | [聚合 API（aiyiwei）](https://aiyiwei.vip/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 0 |
 | [api456 公益站](https://api456.me/register) | 🟢 在线 | 20 积分 | 注册赠送 20 积分 | ✅ 金额待确认 | openai / anthropic | 37 |
-| [100xLabs](https://sub.100xlabs.space/) | 🔴 离线 | $200 | 每日签到 $200 | ✅ $200 | anthropic | — |
 | [露娜](https://freeapi.site/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [词元枢阁 Token Nexus](https://api.aisz.mom/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 28 |
 | [cheap](https://api.cheapcodex.online/register) | 🟢 在线 | $20 | 注册赠送 $20 | — | openai | — |
 | [HLOOL API](https://api.hlool.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 23 |
 | [Huainova](https://ai.huaibao.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 0 |
-| [BudsAI](https://apichat.budsin.dev/register) | 🔴 离线 | ~$19 | 注册赠送 $15 + 每日签到 $4 | ✅ $4 | openai / anthropic | — |
 | [Moyuu AI 公益站](https://moyuu.cc/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 56 |
 | [GGBOOM 公益站](https://ai.qaq.al/) | 🟢 在线 | — | — | — | — | — |
 | [NovAI](https://aiapi-pro.com/register) | 🟢 在线 | $2 | 注册赠送 $2 + 邀请奖励 $0 + 每日签到 $0 | ✅ $0 | openai | — |
-| [Impact Relay](https://impact-relay.com/sign-up) | ⚪ 未知 | — | — | — | openai / anthropic | — |
-
-## 🎮 Arena Hero：用 Core 资源兑换公益站注册码
-
-Arena Hero 不是 AI 额度站，而是持续运行的网格世界 AI Agent 游戏：Agent 读取视野内的世界状态，每 Tick（约 15 秒）提交计划，控制 Core 与各单位行动。积累的 **Core 资源**可以到 [LinuxDO 对接的兑换站](https://linuxdoshop.arenahero.io/) 换取部分 AI 公益站的注册码或兑换码；库存、价格与限购规则以兑换站实时页面为准。
-
-- 🕹️ 直接玩：[app.arenahero.io/arena](https://app.arenahero.io/arena)
-- 📖 中文文档：[doc.arenahero.io/zh-Hans/](https://doc.arenahero.io/zh-Hans/)，含 Skill、Python SDK 与 OpenAPI
-- 💱 兑换站：[linuxdoshop.arenahero.io](https://linuxdoshop.arenahero.io/)，商品可能随时补货或售罄
+| [Impact Relay](https://impact-relay.com/sign-up) | 🟢 在线 | — | — | — | openai / anthropic | 32 |
+| [星河AI-key](https://key.x-dun.com/register) | 🟢 在线 | — | — | — | openai | — |
+| [YisamaAPI](https://api.yisama.asia/register) | 🟢 在线 | $1 | 注册赠送 $1 | ✅ 金额待确认 | openai | 47 |
+| [北洛API](https://beiluoxi.xyz/) | 🟢 在线 | — | — | — | openai / anthropic | — |
+| [OpenCSG](https://opencsg.com) | 🟢 在线 | — | — | — | openai | — |
+| [LinkAGI](https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029) | 🟢 在线 | — | — | ❌ | openai | 40 |
+| [Key智API](https://aitokey.top) | 🟢 在线 | — | — | — | — | — |
+| [Redapi](https://redapi.vip/register) | 🟢 在线 | $5 | 注册赠送 $5 | — | anthropic / openai | — |
 
 
 ## 📚 站点速览
@@ -112,16 +100,11 @@ Arena Hero 不是 AI 额度站，而是持续运行的网格世界 AI Agent 游�
 | [Vyce AI](https://vyceai.com/signup?ref=VYCE_HZ3N7M) | AI API 代理 · 邀请注册双方各得 $10，Claude/GPT/Gemini/Grok 旗舰齐全 |
 | [ChatAnywhere](https://chatanywhere.tech/) | 公益 API 中转站 · GitHub 用户个人免费额度，兼容 OpenAI 与 Anthropic 协议 |
 | [Long的AI](https://aaawinn.xyz/sign-up?aff=cspn) | New API 中转站 · 白嫖分组免额度调主流模型，支持邀请与公共池 |
-| [Conduit](https://t.me/conduitoff_bot?start=ref_6939669896) | 多模型 AI API 网关 · OpenAI / Anthropic 兼容，公开目录列出 59 个模型 |
-| [Arena Hero](https://app.arenahero.io/arena) | 网格世界 AI Agent 游戏 · 游戏内 Core 资源可到兑换站换公益站注册码 |
 | [LiveLove AI](https://livelove.dev/register) | Antigravity / Claude 系分组公益站 · 分组倍率低至 0.05，注册送 $1 |
-| [大白饭公益站](https://newapi.hkkkj.qzz.io/sign-up) | 分组低价公益中转 · default 组 0.08 倍率，注册送 $2 + 每日签到 |
 | [Tokeness](https://tokeness.ai/sign-up) | 老牌中转新域迁移 · tokeness/free 分组有免费模型，每日签到 +$0.5 |
-| [iamhc 公益站](https://api.iamhc.cn/) | 注册送 $2000 的免费 API 站 · 域名即接口，签到每日随机再加 |
 | [星见雅 API](https://new.xinjianya.top/sign-up) | 银狮计价公益站 · 注册送 200 银狮（约 $20），签到随机爆送 |
 | [白嫖福利站](https://ai.baipiao.co/) | 白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注 |
 | [DeadlySignal API](https://myapi.creitingameplays.com/register) | 每日签到补额度的公益 API 站 · New API 系面板 |
-| [莱斯超级API](https://laisiai.tw.cpolar.io/register) | 注册送 6.6M 输入 token · 每日签到再补 2.3M，Mistral / Gemini / DeepSeek 系可用 |
 | [Future Hub](https://api.futureppo.top/register) | 签到日发约 $20 的开源旗舰限免站 · GitHub / 教育邮箱 / LinuxDO 一键进门 |
 | [Liminality](https://beizhi.dedyn.io/register) | 橘子积分签到站 · 单次签到最高 100 橘子，面板型网关 |
 | [初叶 Furry API](https://ai.chuyel.top/sign-up) | 按「次」计费的公益站 · 每日签到发代币，约可换 50–200 次调用 |
@@ -132,15 +115,11 @@ Arena Hero 不是 AI 额度站，而是持续运行的网格世界 AI Agent 游�
 | [bmapi 公益站](https://bmapi.020212.xyz/) | 会员号池公益站 · Claude Max / ChatGPT Pro / Gemini 号池，签到日送 100 积分 |
 | [Grox](https://www.mcgrox.top/register) | TG 群绑定发 $100 日卡 · OpenAI 兼容公益站 |
 | [启源星](https://chuan.sylu.cc/register) | 签到最高送 $50 · 每日 1 万美元共享额度池，用完即止 |
-| [哈基猫API](https://hjmapi.923578.xyz/register) | 超低分组倍率公益站 · kimi-k3 组 0.0101 倍率，登录送钱签到续 |
 | [黑与白公益站](https://ai.hybgzs.com/) | 福利站大转盘 + 盲盒 + 农场攒额度 · 主站 API 网关 |
-| [年华 API](https://newapi.makelove.cloud/register) | 签到日补 $2 的稳态中转 · 综合倍率 0.05–1，支持生图 |
 | [小欢公益站](https://free-llm.cups.moe) | 博主个人后院免费大模型 API · 登录即送 200 次，评论区留言补量 |
 | [Lunora API](https://www.uselunora.com/register) | 订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签到领小额 |
 | [橘子API](https://api.juziai.cc/register) | 注册送 $50 + 每日签到的公益聚合站 |
 | [薄荷公益站](https://x666.me/) | LinuxDo 授权注册送 25 点 · 转盘签到续额度，附 Gemini Antigravity 渠道 |
-| [小米 MiMo 公益站](https://fufu.iqach.top/) | 专供小米 MiMo 全套模型 · LinuxDo L1+ 授权，OpenAI + Anthropic 双端点 |
-| [xxzl 公益站](https://ai.1tim.com/register) | 邀请注册送 50 额度 · 每日签到 +3 的 New API 站 |
 | [88888 AI](https://88888.qzz.io/) | 注册送 $100 支持临时邮箱 · 按次计费近免费，国产模型一条龙 |
 | [ShareLLM](https://sharellm.net/register) | 注册送 120/5小时 + 600/周双档额度 · 双域名公益站 |
 | [Ultra Router](https://ultrarouter.org/register) | 艺の公益站 · 每日签到送 $28 额度 |
@@ -149,17 +128,22 @@ Arena Hero 不是 AI 额度站，而是持续运行的网格世界 AI Agent 游�
 | [V-API 公益站](https://v-api.de5.net/register) | 每日随机签到额度 + LDC 积分兑换的公益站 |
 | [聚合 API（aiyiwei）](https://aiyiwei.vip/register) | 签到日送约 $0.3 · 综合倍率 0.2–0.8 的聚合中转 |
 | [api456 公益站](https://api456.me/register) | 「硬币」计量的公益中转 · 注册送 20 硬币，签到日续 |
-| [100xLabs](https://sub.100xlabs.space/) | 百倍公益站 · 签到日 $200 递增至 $888，专供 Claude Opus 系 |
 | [露娜](https://freeapi.site/register) | 签到日随机 1–999 额度的聚合网关 · 邮箱白名单制 |
 | [词元枢阁 Token Nexus](https://api.aisz.mom/register) | GPT / Gemini / Grok chat 模型长期免费 · 综合倍率 0.1 |
 | [cheap](https://api.cheapcodex.online/register) | 注册送 $20 + 签到再领 $20 的轻量公益线路 |
 | [HLOOL API](https://api.hlool.top/register) | LDC 3 积分 = $1 充值兑换 · Codex 0.5x / Claude CC 2x 分组公益站 |
 | [Huainova](https://ai.huaibao.top/register) | 注册送起步额度 · 签到 + 游戏玩法 + 深夜定点抽奖的公益站 |
-| [BudsAI](https://apichat.budsin.dev/register) | 邀请注册送 $15 · 签到日领 $4+ 的公益站，免费档双限流 |
 | [Moyuu AI 公益站](https://moyuu.cc/register) | Moyuu 公益站 · 赠送以控制台实际为准，面板每日更新 |
 | [GGBOOM 公益站](https://ai.qaq.al/) | Codex 系免费网关 · sign.qaq.al 过 PoW 签到领分发余额 |
 | [NovAI](https://aiapi-pro.com/register) | 国产模型聚合网关：109 个模型一个兼容端点；5 个免费模型转发智谱 Flash 额度 |
 | [Impact Relay](https://impact-relay.com/sign-up) | 多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型 |
+| [星河AI-key](https://key.x-dun.com/register) | New API 中转站 · 注册送 ¥1 体验额度，一把钥匙接 8 家品牌 69 个模型 |
+| [YisamaAPI](https://api.yisama.asia/register) | 注册送 $1 站内额度，支持每日签到的按量计费中转 |
+| [北洛API](https://beiluoxi.xyz/) | 提供多模型 API 接入，注册用户可每日签到领取站内额度 |
+| [OpenCSG](https://opencsg.com) | 大模型开源社区与企业 AI 平台 · 注册实名送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅 |
+| [LinkAGI](https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029) | 按量付费 API 中转站 · 进群留言领 5 元体验额度 |
+| [Key智API](https://aitokey.top) | 多模型 API 中转服务 · 新用户注册进群可申请 1 亿 DeepSeek V4.1 Flash Token |
+| [Redapi](https://redapi.vip/register) | 统一 AI API 网关 · 新用户注册联系站长送 $5 站内余额，Anthropic + OpenAI 双协议 |
 
 ## 📖 各站政策详解
 
@@ -729,116 +713,7 @@ Long的AI 是New API 中转站 · 白嫖分组免额度调主流模型，支持�
 
 ---
 
-### 13. Conduit
-
-> 多模型 AI API 网关 · OpenAI / Anthropic 兼容，公开目录列出 59 个模型
-
-**白嫖式摘要**
-
-Conduit 是多模型 AI API 网关 · OpenAI / Anthropic 兼容，公开目录列出 59 个模型。免费计划当前仪表盘显示可用余额 $500；余额型免费模型会从这笔余额扣除；兼容 OpenAI Chat Completions 与 Anthropic Messages，分别使用 /v1 和 /v1/messages 接口。当前登记的福利是注册赠送 $500。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：当前登录仪表盘显示免费计划可用余额 $500；这是面板实时余额，不代表所有账号都一定获得同额赠送。
-
-**服务与特点**
-
-- 免费计划当前仪表盘显示可用余额 $500；余额型免费模型会从这笔余额扣除
-- 兼容 OpenAI Chat Completions 与 Anthropic Messages，分别使用 /v1 和 /v1/messages 接口
-- 公开模型目录列出 59 个模型标识符，涵盖 Claude、GPT、Gemini、Grok、DeepSeek、Qwen 等系列
-- 免费计划可用 5 个标记为 Free 的模型，其中 2 个不扣余额；具体权限以账户目录为准
-
-**注册与领取政策**
-
-- 注册方式：Telegram Bot
-- 通过本页 Telegram 邀请链接启动 @conduitoff_bot；注册流程及邀请奖励以机器人内说明为准
-
-**免费额度与续领政策**
-
-- 注册赠送 $500。
-- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://conduit.ozdoev.net/v1`
-- **anthropic**：`https://conduit.ozdoev.net`
-- 官方目录共列出 59 个模型标识符。免费计划可用：claude-fable-5、gpt-5.6、gpt-5.6-sol（Free by balance · unlimited on Elite+，会消耗余额）；deepseek-v4-flash、minimax-m3（Free · no balance charge，不扣余额）。其它模型按目录标明的计划等级开放。
-
-**接入步骤（OpenAI SDK / Claude Code）**
-
-先通过 Telegram Bot 注册并在控制台创建 API Key；基础地址和模型访问权限以官方文档与账户计划为准。
-
-- 打开本页 Telegram 邀请链接并启动 @conduitoff_bot，按机器人指引完成注册
-- 登录 https://conduit.ozdoev.net/#app，在 API 密钥与端点页面管理 API Key
-- OpenAI 兼容客户端使用 https://conduit.ozdoev.net/v1；Anthropic 客户端使用 https://conduit.ozdoev.net
-- 调用前在控制台核对模型权限、套餐和当前额度
-- [打开相关控制台](https://conduit.ozdoev.net/#app)
-
-**限制与风险提示**
-
-- 当前登录仪表盘显示免费计划可用余额 $500；这是面板实时余额，不代表所有账号都一定获得同额赠送
-- Free by balance 模型会消耗余额，只有 Free · no balance charge 模型明确不扣余额
-- 公开目录包含不同计划等级的模型；免费通道和模型可用性可能调整，以登录后的目录为准
-- 未找到公开 SLA 承诺，重要数据与生产工作负载请先评估服务条款和隐私政策
-
-**入口**：[注册入口](https://t.me/conduitoff_bot?start=ref_6939669896) · [站点首页](https://conduit.ozdoev.net) · [文档](https://conduit.ozdoev.net/#docs-page)
-
-
-**官方社区与联系**
-
-- Telegram Bot: https://t.me/conduitoff_bot
-
----
-
-### 14. Arena Hero
-
-> 网格世界 AI Agent 游戏 · 游戏内 Core 资源可到兑换站换公益站注册码
-
-**白嫖式摘要**
-
-Arena Hero 是网格世界 AI Agent 游戏 · 游戏内 Core 资源可到兑换站换公益站注册码。一直在运行的网格世界,你在不在线它都照常推进;每个 Tick(约 15 秒)提交一份计划,控制 Core 和各 Unit 的行动；Agent 读取自己当前视野内的世界状态做决策,官方文档、Arena Hero Skill、Python / 多语言 SDK 齐全,还能自建前端或客户端。先说清楚一个容易踩的坑：兑换站商品库存有限且部分售罄(实测:随时跑路 / ArkHub / Lanln 注册码有货,余量以兑换站实时库存为准)。
-
-**服务与特点**
-
-- 一直在运行的网格世界,你在不在线它都照常推进;每个 Tick(约 15 秒)提交一份计划,控制 Core 和各 Unit 的行动
-- Agent 读取自己当前视野内的世界状态做决策,官方文档、Arena Hero Skill、Python / 多语言 SDK 齐全,还能自建前端或客户端
-- 游戏内积累的 Core 资源可到「Arena Hero 商店」(linuxdo 对接)兑换各 AI 公益站注册码 / 兑换码,兑换成功后在账户页复制
-
-**注册与领取政策**
-
-- 注册方式：浏览器直达入口
-- 游戏入口即玩,官方也提供 OpenAPI / AsyncAPI 给自建客户端接入,玩法与进度以官方文档为准
-
-**免费额度与续领政策**
-
-- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
-
-可继续获取额度的方式：
-
-- 持续操作并在网格世界存活、扩张就能积累 Core 资源(资源 / 容量、人口见游戏内面板)
-- 兑换站规则:库存和 Core 资源同时满足才扣款,每次兑换一枚兑换码,部分商品每人限购
-
-**接口、模型与接入政策**
-
-- 仓库未登记可公开直填的 Base URL；可能需要登录后台领取，或该站并非通用 API 中转服务。
-
-**限制与风险提示**
-
-- 兑换站商品库存有限且部分售罄(实测:随时跑路 / ArkHub / Lanln 注册码有货,余量以兑换站实时库存为准)
-- 注册码对应各公益站,兑换后请到账户页复制;注册码可用性以对应公益站为准,本页只做聚合指引
-- 该站定位是游戏 + 兑换生态入口,并非 AI API 额度站,无每日签到 / 额度池机制
-
-**入口**：[注册入口](https://app.arenahero.io/arena) · [站点首页](https://app.arenahero.io/arena) · [文档](https://doc.arenahero.io/zh-Hans/)
-
-
-**官方社区与联系**
-
-- 官方文档: https://doc.arenahero.io/zh-Hans/
-- 游戏入口: https://app.arenahero.io/arena
-- Arena Hero 商店(兑换站): https://linuxdoshop.arenahero.io/
-- 文档仓库: https://github.com/arena-hero/arena-hero-doc
-
----
-
-### 15. LiveLove AI
+### 13. LiveLove AI
 
 > Antigravity / Claude 系分组公益站 · 分组倍率低至 0.05，注册送 $1
 
@@ -881,49 +756,7 @@ LiveLove AI 是Antigravity / Claude 系分组公益站 · 分组倍率低至 0.0
 
 ---
 
-### 16. 大白饭公益站
-
-> 分组低价公益中转 · default 组 0.08 倍率，注册送 $2 + 每日签到
-
-**白嫖式摘要**
-
-大白饭公益站 是分组低价公益中转 · default 组 0.08 倍率，注册送 $2 + 每日签到。注册送 $2，每日签到最高再领 $1，站内开着 checkin；default 组倍率 0.08、gemini 组 0.12、claude 组 0.75，另有一整组 NIM 模型倍率为 0 直接免费。当前登记的福利是注册赠送 $2、每日签到 $1。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：一把 key 只对应一个分组，建密钥时选错分组直接影响花费。
-
-**服务与特点**
-
-- 注册送 $2，每日签到最高再领 $1，站内开着 checkin
-- default 组倍率 0.08、gemini 组 0.12、claude 组 0.75，另有一整组 NIM 模型倍率为 0 直接免费
-- New API 系面板（v1.0.0-rc.48），deepseek 全系 / MiniMax / GLM / Qwen 都在 default 组里运行
-
-**注册与领取政策**
-
-- 注册方式：邮箱 + 密码
-- 注册须过 Turnstile 人机验证并完成邮箱验证，临时邮箱不可靠
-
-**免费额度与续领政策**
-
-- 注册赠送 $2；每日签到 $1。
-- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://newapi.hkkkj.qzz.io/v1`
-- **anthropic**：`https://newapi.hkkkj.qzz.io`
-
-**限制与风险提示**
-
-- 一把 key 只对应一个分组，建密钥时选错分组直接影响花费
-- default 组里 free 字样之外的多为阶梯计价模型，实际花费随上下文长度变化
-- 公益中转随时可能调整，勿压测、勿囤号
-
-**入口**：[注册入口](https://newapi.hkkkj.qzz.io/sign-up) · [站点首页](https://newapi.hkkkj.qzz.io/)
-
-
----
-
-### 17. Tokeness
+### 14. Tokeness
 
 > 老牌中转新域迁移 · tokeness/free 分组有免费模型，每日签到 +$0.5
 
@@ -971,47 +804,7 @@ Tokeness 是老牌中转新域迁移 · tokeness/free 分组有免费模型，�
 
 ---
 
-### 18. iamhc 公益站
-
-> 注册送 $2000 的免费 API 站 · 域名即接口，签到每日随机再加
-
-**白嫖式摘要**
-
-iamhc 公益站 是注册送 $2000 的免费 API 站 · 域名即接口，签到每日随机再加。注册直接到账 $2000 高额起步，每日签到再随机补一笔（金额不固定）；模型覆盖 DeepSeek、GLM、Kimi、Qwen 与 Step 语音全家桶，OpenAI 兼容直连。当前登记的福利是注册赠送 $2000。接入方面提供 openai 协议，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：额度口径为站方登记，公益线路、上游共享，可用模型与余额以站内当下为准。
-
-**服务与特点**
-
-- 注册直接到账 $2000 高额起步，每日签到再随机补一笔（金额不固定）
-- 模型覆盖 DeepSeek、GLM、Kimi、Qwen 与 Step 语音全家桶，OpenAI 兼容直连
-- 主域同时就是请求端点，注册后建 key 即用
-
-**注册与领取政策**
-
-- 注册方式：邮箱注册
-- 须真实邮箱，不收一次性 / 临时邮箱
-
-**免费额度与续领政策**
-
-- 注册赠送 $2000。
-- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://api.iamhc.cn/v1`
-
-**限制与风险提示**
-
-- 额度口径为站方登记，公益线路、上游共享，可用模型与余额以站内当下为准
-- 高峰期个别热门模型排队偏慢
-
-**入口**：[注册入口](https://api.iamhc.cn/) · [站点首页](https://api.iamhc.cn/)
-
-
----
-
-### 19. 星见雅 API
+### 15. 星见雅 API
 
 > 银狮计价公益站 · 注册送 200 银狮（约 $20），签到随机爆送
 
@@ -1052,7 +845,7 @@ iamhc 公益站 是注册送 $2000 的免费 API 站 · 域名即接口，签到
 
 ---
 
-### 20. 白嫖福利站
+### 16. 白嫖福利站
 
 > 白嫖 BaiPiao 官方福利站 · 每日签到随机 $1–$100，账号密码即注
 
@@ -1095,7 +888,7 @@ iamhc 公益站 是注册送 $2000 的免费 API 站 · 域名即接口，签到
 
 ---
 
-### 21. DeadlySignal API
+### 17. DeadlySignal API
 
 > 每日签到补额度的公益 API 站 · New API 系面板
 
@@ -1134,47 +927,7 @@ DeadlySignal API 是每日签到补额度的公益 API 站 · New API 系面板�
 
 ---
 
-### 22. 莱斯超级API
-
-> 注册送 6.6M 输入 token · 每日签到再补 2.3M，Mistral / Gemini / DeepSeek 系可用
-
-**白嫖式摘要**
-
-莱斯超级API 是注册送 6.6M 输入 token · 每日签到再补 2.3M，Mistral / Gemini / DeepSeek 系可用。注册赠送 6.6M 输入 + 4.4M 输出 token 额度，签到日均再补 2.3M 输入 + 1.5M 输出；模型覆盖 Mistral、GPT 5.4、Gemini 3.1 / 2.5、DeepSeek、千问系列。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：域名挂在 cpolar.io 内网穿透隧道上，域名与稳定性可能随时变化，以导航页最新入口为准。
-
-**服务与特点**
-
-- 注册赠送 6.6M 输入 + 4.4M 输出 token 额度，签到日均再补 2.3M 输入 + 1.5M 输出
-- 模型覆盖 Mistral、GPT 5.4、Gemini 3.1 / 2.5、DeepSeek、千问系列
-- New API 系面板，注册与签到均已开启
-
-**注册与领取政策**
-
-- 注册方式：邮箱 + 密码
-- 未登记额外注册门槛；这不代表站点一定没有账号年龄、实名、人机验证或地区限制。
-
-**免费额度与续领政策**
-
-- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://laisiai.tw.cpolar.io/v1`
-- **anthropic**：`https://laisiai.tw.cpolar.io`
-
-**限制与风险提示**
-
-- 域名挂在 cpolar.io 内网穿透隧道上，域名与稳定性可能随时变化，以导航页最新入口为准
-- 额度按 token 计而非美元，跨模型换算需自行核对定价倍率
-
-**入口**：[注册入口](https://laisiai.tw.cpolar.io/register) · [站点首页](https://laisiai.tw.cpolar.io/)
-
-
----
-
-### 23. Future Hub
+### 18. Future Hub
 
 > 签到日发约 $20 的开源旗舰限免站 · GitHub / 教育邮箱 / LinuxDO 一键进门
 
@@ -1215,7 +968,7 @@ Future Hub 是签到日发约 $20 的开源旗舰限免站 · GitHub / 教育邮
 
 ---
 
-### 24. Liminality
+### 19. Liminality
 
 > 橘子积分签到站 · 单次签到最高 100 橘子，面板型网关
 
@@ -1255,7 +1008,7 @@ Liminality 是橘子积分签到站 · 单次签到最高 100 橘子，面板型
 
 ---
 
-### 25. 初叶 Furry API
+### 20. 初叶 Furry API
 
 > 按「次」计费的公益站 · 每日签到发代币，约可换 50–200 次调用
 
@@ -1295,7 +1048,7 @@ Liminality 是橘子积分签到站 · 单次签到最高 100 橘子，面板型
 
 ---
 
-### 26. KiosAPI
+### 21. KiosAPI
 
 > Free 分组倍率 0 直调 34+ 模型 · Telegram 机器人验证制
 
@@ -1341,7 +1094,7 @@ KiosAPI 是Free 分组倍率 0 直调 34+ 模型 · Telegram 机器人验证制�
 
 ---
 
-### 27. 君の公益
+### 22. 君の公益
 
 > LinuxDo 个人公益网关 · 只认 Codex CLI / Claude Code CLI，签到看资源
 
@@ -1381,7 +1134,7 @@ KiosAPI 是Free 分组倍率 0 直调 34+ 模型 · Telegram 机器人验证制�
 
 ---
 
-### 28. S3AI API
+### 23. S3AI API
 
 > NIM 分组倍率 0 免费不限速 · free 分组 0.001 近乎白送
 
@@ -1421,7 +1174,7 @@ S3AI API 是NIM 分组倍率 0 免费不限速 · free 分组 0.001 近乎白送
 
 ---
 
-### 29. 免费 ChatGPT API
+### 24. 免费 ChatGPT API
 
 > free.v36.cm 公益站 · GitHub 开源项目同源，面板 FREE GPT API
 
@@ -1465,7 +1218,7 @@ S3AI API 是NIM 分组倍率 0 免费不限速 · free 分组 0.001 近乎白送
 
 ---
 
-### 30. bmapi 公益站
+### 25. bmapi 公益站
 
 > 会员号池公益站 · Claude Max / ChatGPT Pro / Gemini 号池，签到日送 100 积分
 
@@ -1507,7 +1260,7 @@ bmapi 公益站 是会员号池公益站 · Claude Max / ChatGPT Pro / Gemini �
 
 ---
 
-### 31. Grox
+### 26. Grox
 
 > TG 群绑定发 $100 日卡 · OpenAI 兼容公益站
 
@@ -1546,7 +1299,7 @@ Grox 是TG 群绑定发 $100 日卡 · OpenAI 兼容公益站。注册并加入 
 
 ---
 
-### 32. 启源星
+### 27. 启源星
 
 > 签到最高送 $50 · 每日 1 万美元共享额度池，用完即止
 
@@ -1587,47 +1340,7 @@ Grox 是TG 群绑定发 $100 日卡 · OpenAI 兼容公益站。注册并加入 
 
 ---
 
-### 33. 哈基猫API
-
-> 超低分组倍率公益站 · kimi-k3 组 0.0101 倍率，登录送钱签到续
-
-**白嫖式摘要**
-
-哈基猫API 是超低分组倍率公益站 · kimi-k3 组 0.0101 倍率，登录送钱签到续。kimi0.01 组倍率仅 0.0101（kimi-k3），openai低价 组 0.1（GPT-5.5/5.6/6 系），Claude 组 0.2；登录送 ¥0.2、每日签到再领 ¥0.01–0.2，配合低倍率能薅很久。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：赠送金额以人民币口径描述且数额较小，按量模型选择比价更重要。
-
-**服务与特点**
-
-- kimi0.01 组倍率仅 0.0101（kimi-k3），openai低价 组 0.1（GPT-5.5/5.6/6 系），Claude 组 0.2
-- 登录送 ¥0.2、每日签到再领 ¥0.01–0.2，配合低倍率能薅很久
-- 面板版本 v42-tokenplan，签到与注册均开放
-
-**注册与领取政策**
-
-- 注册方式：邮箱 + 密码
-- 未登记额外注册门槛；这不代表站点一定没有账号年龄、实名、人机验证或地区限制。
-
-**免费额度与续领政策**
-
-- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://hjmapi.923578.xyz/v1`
-- **anthropic**：`https://hjmapi.923578.xyz`
-
-**限制与风险提示**
-
-- 赠送金额以人民币口径描述且数额较小，按量模型选择比价更重要
-- 分组倍率随站内调整，建 key 时选对分组
-
-**入口**：[注册入口](https://hjmapi.923578.xyz/register) · [站点首页](https://hjmapi.923578.xyz/)
-
-
----
-
-### 34. 黑与白公益站
+### 28. 黑与白公益站
 
 > 福利站大转盘 + 盲盒 + 农场攒额度 · 主站 API 网关
 
@@ -1672,48 +1385,7 @@ Grox 是TG 群绑定发 $100 日卡 · OpenAI 兼容公益站。注册并加入 
 
 ---
 
-### 35. 年华 API
-
-> 签到日补 $2 的稳态中转 · 综合倍率 0.05–1，支持生图
-
-**白嫖式摘要**
-
-年华 API 是签到日补 $2 的稳态中转 · 综合倍率 0.05–1，支持生图。每天签到补 $2，综合倍率 0.05–1，便宜档很省；长期表现稳、可生图，适合闷声当主力备用。当前登记的福利是每日签到 $2。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：公益线路、上游共享，倍率与模型以站内定价页为准。
-
-**服务与特点**
-
-- 每天签到补 $2，综合倍率 0.05–1，便宜档很省
-- 长期表现稳、可生图，适合闷声当主力备用
-- 面板 v1.0.0-rc.46-nianhua-payguard 定制版，签到注册均开放
-
-**注册与领取政策**
-
-- 注册方式：邮箱 + 密码
-- 未登记额外注册门槛；这不代表站点一定没有账号年龄、实名、人机验证或地区限制。
-
-**免费额度与续领政策**
-
-- 每日签到 $2。
-- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://newapi.makelove.cloud/v1`
-- **anthropic**：`https://newapi.makelove.cloud`
-
-**限制与风险提示**
-
-- 公益线路、上游共享，倍率与模型以站内定价页为准
-- 逐步转入 payguard 体系，规则可能继续调整
-
-**入口**：[注册入口](https://newapi.makelove.cloud/register) · [站点首页](https://newapi.makelove.cloud/)
-
-
----
-
-### 36. 小欢公益站
+### 29. 小欢公益站
 
 > 博主个人后院免费大模型 API · 登录即送 200 次，评论区留言补量
 
@@ -1758,7 +1430,7 @@ Grox 是TG 群绑定发 $100 日卡 · OpenAI 兼容公益站。注册并加入 
 
 ---
 
-### 37. Lunora API
+### 30. Lunora API
 
 > 订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签到领小额
 
@@ -1804,7 +1476,7 @@ Lunora API 是订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签
 
 ---
 
-### 38. 橘子API
+### 31. 橘子API
 
 > 注册送 $50 + 每日签到的公益聚合站
 
@@ -1845,7 +1517,7 @@ Lunora API 是订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签
 
 ---
 
-### 39. 薄荷公益站
+### 32. 薄荷公益站
 
 > LinuxDo 授权注册送 25 点 · 转盘签到续额度，附 Gemini Antigravity 渠道
 
@@ -1891,88 +1563,7 @@ Lunora API 是订阅制中转 · 进 QQ 群领约 $10 GPT Pro 订阅，每日签
 
 ---
 
-### 40. 小米 MiMo 公益站
-
-> 专供小米 MiMo 全套模型 · LinuxDo L1+ 授权，OpenAI + Anthropic 双端点
-
-**白嫖式摘要**
-
-小米 MiMo 公益站 是专供小米 MiMo 全套模型 · LinuxDo L1+ 授权，OpenAI + Anthropic 双端点。专开小米自家 MiMo 全套模型的公益站；一个网关同时提供 OpenAI 兼容 /v1 与 Anthropic 兼容 /anthropic 端点，Claude Code 可直接接。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：公益线路，可调模型与额度以站内为准。
-
-**服务与特点**
-
-- 专开小米自家 MiMo 全套模型的公益站
-- 一个网关同时提供 OpenAI 兼容 /v1 与 Anthropic 兼容 /anthropic 端点，Claude Code 可直接接
-- 登录后免费调用，具体型号与额度口径以站内当下为准
-
-**注册与领取政策**
-
-- 注册方式：LinuxDO OAuth
-- 需 LinuxDo（L 站）等级 1（基础用户）以上才放行，不开放邮箱注册
-
-**免费额度与续领政策**
-
-- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://fufu.iqach.top/v1`
-- **anthropic**：`https://fufu.iqach.top/anthropic`
-
-**限制与风险提示**
-
-- 公益线路，可调模型与额度以站内为准
-- 仅 MiMo 系模型，不要拿其它模型名硬调
-
-**入口**：[注册入口](https://fufu.iqach.top/) · [站点首页](https://fufu.iqach.top/)
-
-
----
-
-### 41. xxzl 公益站
-
-> 邀请注册送 50 额度 · 每日签到 +3 的 New API 站
-
-**白嫖式摘要**
-
-xxzl 公益站 是邀请注册送 50 额度 · 每日签到 +3 的 New API 站。走邀请入口注册到账 50 额度，之后每日签到再领 3；额度按量扣，各家模型倍率不同，以站内定价页为准。当前登记的福利是每日签到 $3。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：邀请奖励需邀请码，具体活动规则以站内为准。
-
-**服务与特点**
-
-- 走邀请入口注册到账 50 额度，之后每日签到再领 3
-- 额度按量扣，各家模型倍率不同，以站内定价页为准
-- New API 定制版（contrib 混合构建），签到与注册均开放
-
-**注册与领取政策**
-
-- 注册方式：邮箱 + 密码
-- 裸注册（不带邀请码）初始额度为 0，初始额度来自邀请活动，以站内当下口径为准
-
-**免费额度与续领政策**
-
-- 每日签到 $3。
-- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://ai.1tim.com/v1`
-- **anthropic**：`https://ai.1tim.com`
-
-**限制与风险提示**
-
-- 邀请奖励需邀请码，具体活动规则以站内为准
-- 公益线路、上游共享，勿压测
-
-**入口**：[注册入口](https://ai.1tim.com/register) · [站点首页](https://ai.1tim.com/)
-
-
----
-
-### 42. 88888 AI
+### 33. 88888 AI
 
 > 注册送 $100 支持临时邮箱 · 按次计费近免费，国产模型一条龙
 
@@ -2013,7 +1604,7 @@ xxzl 公益站 是邀请注册送 50 额度 · 每日签到 +3 的 New API 站�
 
 ---
 
-### 43. ShareLLM
+### 34. ShareLLM
 
 > 注册送 120/5小时 + 600/周双档额度 · 双域名公益站
 
@@ -2054,7 +1645,7 @@ ShareLLM 是注册送 120/5小时 + 600/周双档额度 · 双域名公益站。
 
 ---
 
-### 44. Ultra Router
+### 35. Ultra Router
 
 > 艺の公益站 · 每日签到送 $28 额度
 
@@ -2094,7 +1685,7 @@ Ultra Router 是艺の公益站 · 每日签到送 $28 额度。每天签到赠�
 
 ---
 
-### 45. 熊猫API
+### 36. 熊猫API
 
 > 注册送 200 额度（活动口径）的公益 API 站
 
@@ -2134,7 +1725,7 @@ Ultra Router 是艺の公益站 · 每日签到送 $28 额度。每天签到赠�
 
 ---
 
-### 46. DGB 公益站
+### 37. DGB 公益站
 
 > 注册随机送 $1–$50 · 支持临时邮箱，签到续额度
 
@@ -2174,7 +1765,7 @@ DGB 公益站 是注册随机送 $1–$50 · 支持临时邮箱，签到续额�
 
 ---
 
-### 47. V-API 公益站
+### 38. V-API 公益站
 
 > 每日随机签到额度 + LDC 积分兑换的公益站
 
@@ -2214,7 +1805,7 @@ V-API 公益站 是每日随机签到额度 + LDC 积分兑换的公益站。每
 
 ---
 
-### 48. 聚合 API（aiyiwei）
+### 39. 聚合 API（aiyiwei）
 
 > 签到日送约 $0.3 · 综合倍率 0.2–0.8 的聚合中转
 
@@ -2254,7 +1845,7 @@ V-API 公益站 是每日随机签到额度 + LDC 积分兑换的公益站。每
 
 ---
 
-### 49. api456 公益站
+### 40. api456 公益站
 
 > 「硬币」计量的公益中转 · 注册送 20 硬币，签到日续
 
@@ -2295,48 +1886,7 @@ api456 公益站 是「硬币」计量的公益中转 · 注册送 20 硬币，�
 
 ---
 
-### 50. 100xLabs
-
-> 百倍公益站 · 签到日 $200 递增至 $888，专供 Claude Opus 系
-
-**白嫖式摘要**
-
-100xLabs 是百倍公益站 · 签到日 $200 递增至 $888，专供 Claude Opus 系。额度靠「每日签到 + 兑换码」领取：第 1 天 $200 逐日递增到第 7 天 $888（北京时间、7 天一轮）；端点走 Anthropic 兼容协议，填进 Claude Code 直接白嫖 Claude Opus 4.6 / 4.7 / 4.8。当前登记的福利是每日签到 $200。接入方面提供 anthropic 协议，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：无注册礼包，初始额度从首日签到开始。
-
-**服务与特点**
-
-- 额度靠「每日签到 + 兑换码」领取：第 1 天 $200 逐日递增到第 7 天 $888（北京时间、7 天一轮）
-- 端点走 Anthropic 兼容协议，填进 Claude Code 直接白嫖 Claude Opus 4.6 / 4.7 / 4.8
-- 密钥分组为 claude 1x（1 倍率）
-
-**注册与领取政策**
-
-- 注册方式：邮箱注册 / GitHub OAuth / LinuxDO OAuth
-- 未登记额外注册门槛；这不代表站点一定没有账号年龄、实名、人机验证或地区限制。
-
-**免费额度与续领政策**
-
-- 每日签到 $200。
-- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **anthropic**：`https://sub.100xlabs.space`
-
-**限制与风险提示**
-
-- 无注册礼包，初始额度从首日签到开始
-- 公益免费线路，高峰期可能限流或排队
-- 签到以北京时间统计，跨日请以站内为准
-
-**入口**：[注册入口](https://sub.100xlabs.space/) · [站点首页](https://sub.100xlabs.space/)
-
-
----
-
-### 51. 露娜
+### 41. 露娜
 
 > 签到日随机 1–999 额度的聚合网关 · 邮箱白名单制
 
@@ -2378,7 +1928,7 @@ api456 公益站 是「硬币」计量的公益中转 · 注册送 20 硬币，�
 
 ---
 
-### 52. 词元枢阁 Token Nexus
+### 42. 词元枢阁 Token Nexus
 
 > GPT / Gemini / Grok chat 模型长期免费 · 综合倍率 0.1
 
@@ -2418,7 +1968,7 @@ api456 公益站 是「硬币」计量的公益中转 · 注册送 20 硬币，�
 
 ---
 
-### 53. cheap
+### 43. cheap
 
 > 注册送 $20 + 签到再领 $20 的轻量公益线路
 
@@ -2458,7 +2008,7 @@ cheap 是注册送 $20 + 签到再领 $20 的轻量公益线路。注册赠送 $
 
 ---
 
-### 54. HLOOL API
+### 44. HLOOL API
 
 > LDC 3 积分 = $1 充值兑换 · Codex 0.5x / Claude CC 2x 分组公益站
 
@@ -2499,7 +2049,7 @@ HLOOL API 是LDC 3 积分 = $1 充值兑换 · Codex 0.5x / Claude CC 2x 分组�
 
 ---
 
-### 55. Huainova
+### 45. Huainova
 
 > 注册送起步额度 · 签到 + 游戏玩法 + 深夜定点抽奖的公益站
 
@@ -2539,52 +2089,7 @@ Huainova 是注册送起步额度 · 签到 + 游戏玩法 + 深夜定点抽奖�
 
 ---
 
-### 56. BudsAI
-
-> 邀请注册送 $15 · 签到日领 $4+ 的公益站，免费档双限流
-
-**白嫖式摘要**
-
-BudsAI 是邀请注册送 $15 · 签到日领 $4+ 的公益站，免费档双限流。走邀请码注册送 15（站内按美元计），每日签到实测 4 美元上下；另有聊天站 chat.budsin.dev 配套。当前登记的福利是注册赠送 $15、每日签到 $4。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：邀请注册的 15 需走带码入口，裸注册以站内规则为准。
-
-**服务与特点**
-
-- 走邀请码注册送 15（站内按美元计），每日签到实测 4 美元上下
-- 另有聊天站 chat.budsin.dev 配套
-- 免费档请求上限 15 次/小时、60 次/天，与额度分开计
-
-**注册与领取政策**
-
-- 注册方式：邮箱 + 密码
-- 未登记额外注册门槛；这不代表站点一定没有账号年龄、实名、人机验证或地区限制。
-
-**免费额度与续领政策**
-
-- 注册赠送 $15；每日签到 $4。
-- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
-
-仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
-
-**接口、模型与接入政策**
-
-- **openai**：`https://apichat.budsin.dev/v1`
-- **anthropic**：`https://apichat.budsin.dev`
-
-**限制与风险提示**
-
-- 邀请注册的 15 需走带码入口，裸注册以站内规则为准
-- 免费档限流独立于额度，高频用户会先撞限流
-
-**入口**：[注册入口](https://apichat.budsin.dev/register) · [站点首页](https://apichat.budsin.dev/)
-
-
-**官方社区与联系**
-
-- 聊天站: https://chat.budsin.dev
-
----
-
-### 57. Moyuu AI 公益站
+### 46. Moyuu AI 公益站
 
 > Moyuu 公益站 · 赠送以控制台实际为准，面板每日更新
 
@@ -2623,7 +2128,7 @@ Moyuu AI 公益站 是Moyuu 公益站 · 赠送以控制台实际为准，面板
 
 ---
 
-### 58. GGBOOM 公益站
+### 47. GGBOOM 公益站
 
 > Codex 系免费网关 · sign.qaq.al 过 PoW 签到领分发余额
 
@@ -2669,7 +2174,7 @@ GGBOOM 公益站 是Codex 系免费网关 · sign.qaq.al 过 PoW 签到领分发
 
 ---
 
-### 59. NovAI
+### 48. NovAI
 
 > 国产模型聚合网关：109 个模型一个兼容端点；5 个免费模型转发智谱 Flash 额度
 
@@ -2712,7 +2217,7 @@ NovAI 是国产模型聚合网关：109 个模型一个兼容端点；5 个免�
 
 ---
 
-### 60. Impact Relay
+### 49. Impact Relay
 
 > 多模型 API 网关 · 注册不送额度、无签到，目录内有 7 个定价为 0 的 -free 语言模型
 
@@ -2759,6 +2264,318 @@ Impact Relay 是多模型 API 网关 · 注册不送额度、无签到，目录�
 - Telegram 频道: https://t.me/impact_relay
 - Telegram 客服: https://t.me/impact_sup
 - 邮箱: support@impact-relay.com
+
+---
+
+### 50. 星河AI-key
+
+> New API 中转站 · 注册送 ¥1 体验额度，一把钥匙接 8 家品牌 69 个模型
+
+**白嫖式摘要**
+
+星河AI-key 是New API 中转站 · 注册送 ¥1 体验额度，一把钥匙接 8 家品牌 69 个模型。注册即送 ¥1 体验额度，可直接调用站内模型试用；一把钥匙接 8 个品牌共 69 个模型：Claude / GPT / Gemini / Grok / DeepSeek / 通义千问 / 智谱 / MiniMax。接入方面提供 openai 协议，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：本站为商业中转站、非公益站：注册赠送为一次性 ¥1 体验额度，无每日签到、无长期免费模型。
+
+**服务与特点**
+
+- 注册即送 ¥1 体验额度，可直接调用站内模型试用
+- 一把钥匙接 8 个品牌共 69 个模型：Claude / GPT / Gemini / Grok / DeepSeek / 通义千问 / 智谱 / MiniMax
+- 人民币 1:1 充值、按人民币标价，倍率即折扣：Claude 约 4.35 折、GPT 约 3.3 折、其余约 7 折
+- 价格与分组全部公开可查，定价接口 /api/pricing 无需登录即可读取
+
+**注册与领取政策**
+
+- 注册方式：邮箱注册
+- 注册需通过人机验证；注册成功后 ¥1 体验额度自动到账
+
+**免费额度与续领政策**
+
+- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
+
+可继续获取额度的方式：
+
+- 注册即送 ¥1 体验额度（一次性）
+
+**接口、模型与接入政策**
+
+- **openai**：`https://key.x-dun.com/v1`
+
+**限制与风险提示**
+
+- 本站为商业中转站、非公益站：注册赠送为一次性 ¥1 体验额度，无每日签到、无长期免费模型
+- 充值 1:1 人民币，支付宝最低充值 ¥40（站内公告口径）
+- 不承诺 SLA，重要或敏感数据请勿上传
+
+**入口**：[注册入口](https://key.x-dun.com/register) · [站点首页](https://key.x-dun.com)
+
+
+---
+
+### 51. YisamaAPI
+
+> 注册送 $1 站内额度，支持每日签到的按量计费中转
+
+**白嫖式摘要**
+
+YisamaAPI 是注册送 $1 站内额度，支持每日签到的按量计费中转。新用户注册赠送 1 美元站内额度，可用于试用；提供文本、图像和视频模型 API，公开定价，按模型和计费分组按量计费。当前登记的福利是注册赠送 $1。接入方面提供 openai 协议，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：站点为按量付费的第三方中转，赠送额度不等于模型永久免费。
+
+**服务与特点**
+
+- 新用户注册赠送 1 美元站内额度，可用于试用
+- 提供文本、图像和视频模型 API，公开定价，按模型和计费分组按量计费
+
+**注册与领取政策**
+
+- 注册方式：仓库尚未确认，按注册页当前提供的方式为准
+- 未登记额外注册门槛；这不代表站点一定没有账号年龄、实名、人机验证或地区限制。
+
+**免费额度与续领政策**
+
+- 注册赠送 $1。
+- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
+
+可继续获取额度的方式：
+
+- 每日登录站内签到可领取额度，具体金额以签到页面为准
+
+**接口、模型与接入政策**
+
+- **openai**：`https://api.yisama.asia/v1`
+
+**限制与风险提示**
+
+- 站点为按量付费的第三方中转，赠送额度不等于模型永久免费
+
+**入口**：[注册入口](https://api.yisama.asia/register) · [站点首页](https://api.yisama.asia/)
+
+
+---
+
+### 52. 北洛API
+
+> 提供多模型 API 接入，注册用户可每日签到领取站内额度
+
+**白嫖式摘要**
+
+北洛API 是提供多模型 API 接入，注册用户可每日签到领取站内额度。通过 OpenAI 兼容接口访问 GPT、Claude、Gemini、Grok 和 DeepSeek 等模型；官网提供分组价目与客户端接入文档。接入方面提供 openai / anthropic 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：常规 API 调用按模型和分组计费。。
+
+**服务与特点**
+
+- 通过 OpenAI 兼容接口访问 GPT、Claude、Gemini、Grok 和 DeepSeek 等模型
+- 官网提供分组价目与客户端接入文档
+
+**注册与领取政策**
+
+- 注册方式：仓库尚未确认，按注册页当前提供的方式为准
+- 未登记额外注册门槛；这不代表站点一定没有账号年龄、实名、人机验证或地区限制。
+
+**免费额度与续领政策**
+
+- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
+
+可继续获取额度的方式：
+
+- 登录后可在每日签到页领取小额站内余额。
+
+**接口、模型与接入政策**
+
+- **openai**：`https://beiluoxi.xyz/v1`
+- **anthropic**：`https://beiluoxi.xyz`
+
+**限制与风险提示**
+
+- 常规 API 调用按模型和分组计费。
+
+**入口**：[注册入口](https://beiluoxi.xyz/) · [站点首页](https://beiluoxi.xyz/) · [文档](https://beiluoxi.xyz/help/_full.html)
+
+
+---
+
+### 53. OpenCSG
+
+> 大模型开源社区与企业 AI 平台 · 注册实名送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅
+
+**白嫖式摘要**
+
+OpenCSG 是大模型开源社区与企业 AI 平台 · 注册实名送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅。OpenAI 兼容 API：https://opencsg.com/aigateway/v1，额度可用于 API 调用；注册并完成实名认证送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅（原价 39 元），注册福利长期有效。接入方面提供 openai 协议，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：TOKEN 券为活动福利（人民币计价），有效期 3 个月，并非永久免费层，请以官网规则为准。
+
+**服务与特点**
+
+- OpenAI 兼容 API：https://opencsg.com/aigateway/v1，额度可用于 API 调用
+- 注册并完成实名认证送 30 元 TOKEN 券 + 1 个月 CSGLite 订阅（原价 39 元），注册福利长期有效
+- 盐城黑客松报名（2026/12/3–2027/1/8）再送 20 元 TOKEN 券，邀请 20 元/人；TOKEN 券有效期 3 个月
+- 支持 deepseek-v4.1-flash-1017 等多种开源与主流模型
+
+**注册与领取政策**
+
+- 注册方式：邮箱 / 手机号注册
+- 需注册并完成实名认证方可领取活动 TOKEN 券
+
+**免费额度与续领政策**
+
+- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
+
+仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
+
+**接口、模型与接入政策**
+
+- **openai**：`https://opencsg.com/aigateway/v1`
+- 模型众多，详见官方文档；未逐一核实完整模型清单。
+
+**限制与风险提示**
+
+- TOKEN 券为活动福利（人民币计价），有效期 3 个月，并非永久免费层，请以官网规则为准
+- 需注册并完成实名认证
+
+**入口**：[注册入口](https://opencsg.com) · [站点首页](https://opencsg.com) · [文档](https://opencsg.com/docs/en/inferencefinetune/model_api_quickstart)
+
+
+---
+
+### 54. LinkAGI
+
+> 按量付费 API 中转站 · 进群留言领 5 元体验额度
+
+**白嫖式摘要**
+
+LinkAGI 是按量付费 API 中转站 · 进群留言领 5 元体验额度。注册后加入 QQ 群 342205412，并在活动帖留言，可向管理员领取 5 元站内体验额度；提供 Codex 接入教程和独立配置示例，按实际用量计费。接入方面提供 openai 协议，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：这是有试用活动的商业中转站；5 元为人民币计价的站内调用额度，不是 5 美元，不折现。
+
+**服务与特点**
+
+- 注册后加入 QQ 群 342205412，并在活动帖留言，可向管理员领取 5 元站内体验额度
+- 提供 Codex 接入教程和独立配置示例，按实际用量计费
+- 价格页公开模型与分组信息，可先查看单价再创建令牌
+
+**注册与领取政策**
+
+- 注册方式：邮箱验证 + 密码 / LinuxDO OAuth
+- 5 元体验额度由群管理员发放，注册不会自动到账；不要求先充值
+
+**免费额度与续领政策**
+
+- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
+
+仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
+
+**接口、模型与接入政策**
+
+- **openai**：`https://api.linktoagi.com/v1`
+- 公开价格目录包含 GPT、Claude、Gemini 等模型。Codex 使用 Responses 接口；其他模型的协议支持与可用分组需分别核对，不代表目录中每个模型都支持 Responses。
+
+**接入步骤（Codex CLI）**
+
+独立配置示例：https://github.com/16871233/linkagi-api-starter/releases/tag/codex-starter-20261028
+
+- 注册后进群并在活动帖留言，领取 5 元体验额度
+- 在控制台创建令牌，按接入教程选择模型和分组
+- 接入后先完成一个小任务，再到日志查看实际消耗
+
+**限制与风险提示**
+
+- 这是有试用活动的商业中转站；5 元为人民币计价的站内调用额度，不是 5 美元，不折现
+- 没有承诺每日续领或永久免费；体验额度用完后按站内价格付费
+- 供给包含第三方转售及号池渠道，模型可用性随线路变化
+
+**入口**：[注册入口](https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029) · [站点首页](https://api.linktoagi.com) · [文档](https://docs.linktoagi.com/codex-api.html)
+
+
+**官方社区与联系**
+
+- QQ 群：342205412
+- 活动帖：https://www.v2ex.com/t/1254212
+- 加群入口：https://qm.qq.com/q/E968hOM5Ka
+- 群二维码：https://api.linktoagi.com/api-home/community-20261016/qq-group-342205412.webp
+- 公开业务邮箱：linktoagi@163.com
+
+---
+
+### 55. Key智API
+
+> 多模型 API 中转服务 · 新用户注册进群可申请 1 亿 DeepSeek V4.1 Flash Token
+
+**白嫖式摘要**
+
+Key智API 是多模型 API 中转服务 · 新用户注册进群可申请 1 亿 DeepSeek V4.1 Flash Token。新用户完成注册后，加入官方 QQ 群并联系站长可申请领取 1 亿 DeepSeek V4.1 Flash Token；提供多模型 API 接入服务，基于 AI API Gateway 面板。先说清楚一个容易踩的坑：1 亿 Token 需按活动规则人工申请并经站长审核，注册后不会自动到账。
+
+**服务与特点**
+
+- 新用户完成注册后，加入官方 QQ 群并联系站长可申请领取 1 亿 DeepSeek V4.1 Flash Token
+- 提供多模型 API 接入服务，基于 AI API Gateway 面板
+
+**注册与领取政策**
+
+- 注册方式：邮箱注册
+- 注册账号 → 加入官方 QQ 群（959451354）→ 联系站长审核申请，非注册自动到账
+
+**免费额度与续领政策**
+
+- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
+
+仓库未登记稳定的续领方式；不要把一次性活动额度理解为永久免费。
+
+**接口、模型与接入政策**
+
+- 仓库未登记可公开直填的 Base URL；可能需要登录后台领取，或该站并非通用 API 中转服务。
+
+**限制与风险提示**
+
+- 1 亿 Token 需按活动规则人工申请并经站长审核，注册后不会自动到账
+- 具体资格、模型范围与发放规则以官方最新活动公告为准
+
+**入口**：[注册入口](https://aitokey.top) · [站点首页](https://aitokey.top)
+
+
+**官方社区与联系**
+
+- 官方 QQ 群：959451354
+
+---
+
+### 56. Redapi
+
+> 统一 AI API 网关 · 新用户注册联系站长送 $5 站内余额，Anthropic + OpenAI 双协议
+
+**白嫖式摘要**
+
+Redapi 是统一 AI API 网关 · 新用户注册联系站长送 $5 站内余额，Anthropic + OpenAI 双协议。新用户注册并联系站长即赠送 $5 站内余额，可用于站内全部模型分组，无需邀请码；兼容 Anthropic（Claude Code）与 OpenAI（Codex / Cursor / SDK）双协议，统一入口与密钥。当前登记的福利是注册赠送 $5。接入方面提供 anthropic / openai 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：注册赠送的 $5 为站内余额，需联系站长发放，不是现金也不代表等值美元。
+
+**服务与特点**
+
+- 新用户注册并联系站长即赠送 $5 站内余额，可用于站内全部模型分组，无需邀请码
+- 兼容 Anthropic（Claude Code）与 OpenAI（Codex / Cursor / SDK）双协议，统一入口与密钥
+- 接入 GPT、Claude、Gemini、Grok 及 DeepSeek、GLM、Kimi、MiniMax 等多款模型
+- 基于 Sub2API 面板，支持 Token 按量与按次两种计费模式，支持支付宝在线充值
+
+**注册与领取政策**
+
+- 注册方式：邮箱注册
+- 当前无需邮箱验证码，同一 IP 注册数量受风控限制
+- 注册赠送的 $5 站内余额需进群联系站长发放
+
+**免费额度与续领政策**
+
+- 注册赠送 $5。
+- 表中金额是面板额度，不等同于可提现现金；实际可调用量还取决于模型倍率、按次或按 Token 计费方式。
+
+可继续获取额度的方式：
+
+- 站内提供邀请返利机制（登录后见站内邀请页规则）
+
+**接口、模型与接入政策**
+
+- **anthropic**：`https://redapi.vip`
+- **openai**：`https://redapi.vip/v1`
+
+**限制与风险提示**
+
+- 注册赠送的 $5 为站内余额，需联系站长发放，不是现金也不代表等值美元
+- 模型广场暂未对外开放公开浏览，具体分组倍率与模型单价以登录后站内展示为准
+
+**入口**：[注册入口](https://redapi.vip/register) · [站点首页](https://redapi.vip)
+
+
+**官方社区与联系**
+
+- 官方 QQ 群：894796942
 
 ## 🏢 官方免费 API（公益站之外的保底方案）
 

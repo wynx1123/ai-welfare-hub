@@ -6,7 +6,7 @@ A community-maintained directory of AI API free credits, daily check-ins, and co
 
 **[Browse the directory](https://wynx1123.github.io/ai-welfare-hub/)** · [Detailed provider policies in Chinese](README.md) · [Report a correction](https://github.com/wynx1123/ai-welfare-hub/issues)
 
-The directory currently lists **60 services**. It aggregates public information; it does not provide API access or operate the listed services. Some entries are games, tools, or paid gateways with trial offers rather than general-purpose free API services.
+The directory currently lists **56 services**. It aggregates public information; it does not provide API access or operate the listed services. Some entries are games, tools, or paid gateways with trial offers rather than general-purpose free API services.
 
 ## What it does
 
@@ -26,7 +26,7 @@ Provider names are kept in their original form. This English overview covers how
 - **Reachable** only means the homepage or a public endpoint responded during a probe. It does not establish that registration, credit delivery, authenticated model calls, or upstream capacity work. WAF challenges and maintenance can affect results.
 - **Referral disclosure:** some registration links include parameters such as aff, ref, code, or i. The registrant and repository maintainer may receive rewards. You can use a provider's homepage instead if you prefer, but referral-specific offers may then be unavailable.
 
-> Public-endpoint snapshot: 2026-12-08T05:57:12.685Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
+> Public-endpoint snapshot: 2026-12-08T16:55:08.458Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
 
 ## Provider snapshot
 
@@ -37,7 +37,7 @@ The amounts below are recorded offers, not promises of current availability. See
 | [AgentRouter](https://agentrouter.org/register?aff=NARV) | 🟢 Reachable | $100 | $50 | $25 | — | anthropic / openai |
 | [Matrix](https://matrix.mzsjai.com/login) | 🟢 Reachable | — | 600 points | — | — | — |
 | [肖恩Ai](https://free.supxh.xin/register?code=FKGTEA) | 🟢 Reachable | ~5000 points | — | ~2000 points | — | — |
-| [SeekAI](https://seekai.cc/sign-up?aff=jVlv) | 🔴 Unreachable | — | — | — | — | — |
+| [SeekAI](https://seekai.cc/sign-up?aff=jVlv) | 🟢 Reachable | — | — | — | — | — |
 | [NOFX](https://nofx.one/zh-CN/sign-in?ref=1B51CYR5) | 🟢 Reachable | 20 points | 5 points | 5 points | — | — |
 | [维云](https://vsllm.com/register?aff=Aci9) | 🟢 Reachable | — | — | Amount unconfirmed | — | anthropic / openai |
 | [DoCode](https://docode.cc/register?aff=7bWb) | 🟢 Reachable | ~$300 | ~$60 | Not enabled | — | anthropic / openai |
@@ -46,16 +46,11 @@ The amounts below are recorded offers, not promises of current availability. See
 | [Vyce AI](https://vyceai.com/signup?ref=VYCE_HZ3N7M) | 🟢 Reachable | — | ~$10 | — | — | openai |
 | [ChatAnywhere](https://chatanywhere.tech/) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [Long的AI](https://aaawinn.xyz/sign-up?aff=cspn) | 🟢 Reachable | $5 | — | Not enabled | — | openai / anthropic |
-| [Conduit](https://t.me/conduitoff_bot?start=ref_6939669896) | 🔴 Unreachable | $500 | — | — | — | openai / anthropic |
-| [Arena Hero](https://app.arenahero.io/arena) | 🟢 Reachable | — | — | — | — | — |
 | [LiveLove AI](https://livelove.dev/register) | 🟢 Reachable | $1 | — | — | — | openai / anthropic |
-| [大白饭公益站](https://newapi.hkkkj.qzz.io/sign-up) | 🟢 Reachable | $2 | — | $1 | — | openai / anthropic |
 | [Tokeness](https://tokeness.ai/sign-up) | 🟢 Reachable | — | — | ~$0.50 | — | openai / anthropic |
-| [iamhc 公益站](https://api.iamhc.cn/) | 🟢 Reachable | ~$2000 | — | — | — | openai |
 | [星见雅 API](https://new.xinjianya.top/sign-up) | 🟢 Reachable | ~$20 | — | Amount unconfirmed | — | openai / anthropic |
 | [白嫖福利站](https://ai.baipiao.co/) | 🟢 Reachable | — | — | — | — | — |
 | [DeadlySignal API](https://myapi.creitingameplays.com/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
-| [莱斯超级API](https://laisiai.tw.cpolar.io/register) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [Future Hub](https://api.futureppo.top/register) | 🟢 Reachable | — | — | ~$20 | — | openai / anthropic |
 | [Liminality](https://beizhi.dedyn.io/register) | 🟢 Reachable | — | — | ~100 points | — | openai / anthropic |
 | [初叶 Furry API](https://ai.chuyel.top/sign-up) | 🟢 Reachable | — | — | ~10 points | — | openai / anthropic |
@@ -66,15 +61,11 @@ The amounts below are recorded offers, not promises of current availability. See
 | [bmapi 公益站](https://bmapi.020212.xyz/) | 🟢 Reachable | — | — | 100 points | — | openai / anthropic |
 | [Grox](https://www.mcgrox.top/register) | 🟢 Reachable | ~$100 | — | — | — | openai |
 | [启源星](https://chuan.sylu.cc/register) | 🟢 Reachable | — | $50 | $50 | — | openai / anthropic |
-| [哈基猫API](https://hjmapi.923578.xyz/register) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [黑与白公益站](https://ai.hybgzs.com/) | 🟢 Reachable | — | — | — | — | openai / anthropic |
-| [年华 API](https://newapi.makelove.cloud/register) | 🔴 Unreachable | — | — | $2 | — | openai / anthropic |
 | [小欢公益站](https://free-llm.cups.moe) | 🟢 Reachable | — | — | — | — | — |
 | [Lunora API](https://www.uselunora.com/register) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [橘子API](https://api.juziai.cc/register) | 🟢 Reachable | $50 | — | Amount unconfirmed | — | openai / anthropic |
 | [薄荷公益站](https://x666.me/) | 🟢 Reachable | $25 | $25 | Not enabled | — | openai / anthropic |
-| [小米 MiMo 公益站](https://fufu.iqach.top/) | 🔴 Unreachable | — | — | — | — | openai / anthropic |
-| [xxzl 公益站](https://ai.1tim.com/register) | 🔴 Unreachable | — | — | $3 | — | openai / anthropic |
 | [88888 AI](https://88888.qzz.io/) | 🟢 Reachable | $100 | — | — | — | openai |
 | [ShareLLM](https://sharellm.net/register) | 🟢 Reachable | ~$120 | — | Not enabled | — | openai / anthropic |
 | [Ultra Router](https://ultrarouter.org/register) | 🟢 Reachable | — | — | ~$28 | — | openai / anthropic |
@@ -83,17 +74,22 @@ The amounts below are recorded offers, not promises of current availability. See
 | [V-API 公益站](https://v-api.de5.net/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [聚合 API（aiyiwei）](https://aiyiwei.vip/register) | 🟢 Reachable | — | — | Amount unconfirmed | — | openai / anthropic |
 | [api456 公益站](https://api456.me/register) | 🟢 Reachable | 20 points | — | Amount unconfirmed | — | openai / anthropic |
-| [100xLabs](https://sub.100xlabs.space/) | 🔴 Unreachable | — | — | $200 | — | anthropic |
 | [露娜](https://freeapi.site/register) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [词元枢阁 Token Nexus](https://api.aisz.mom/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [cheap](https://api.cheapcodex.online/register) | 🟢 Reachable | $20 | — | — | — | openai |
 | [HLOOL API](https://api.hlool.top/register) | 🟢 Reachable | — | — | Amount unconfirmed | — | openai / anthropic |
 | [Huainova](https://ai.huaibao.top/register) | 🟢 Reachable | — | — | Amount unconfirmed | — | openai / anthropic |
-| [BudsAI](https://apichat.budsin.dev/register) | 🔴 Unreachable | ~$15 | — | ~$4 | — | openai / anthropic |
 | [Moyuu AI 公益站](https://moyuu.cc/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [GGBOOM 公益站](https://ai.qaq.al/) | 🟢 Reachable | — | — | — | — | — |
 | [NovAI](https://aiapi-pro.com/register) | 🟢 Reachable | $2 | $0 | $0 | — | openai |
-| [Impact Relay](https://impact-relay.com/sign-up) | ⚪ Unknown | — | — | — | — | openai / anthropic |
+| [Impact Relay](https://impact-relay.com/sign-up) | 🟢 Reachable | — | — | — | — | openai / anthropic |
+| [星河AI-key](https://key.x-dun.com/register) | 🟢 Reachable | — | — | — | — | openai |
+| [YisamaAPI](https://api.yisama.asia/register) | 🟢 Reachable | $1 | — | Amount unconfirmed | — | openai |
+| [北洛API](https://beiluoxi.xyz/) | 🟢 Reachable | — | — | — | — | openai / anthropic |
+| [OpenCSG](https://opencsg.com) | 🟢 Reachable | — | — | — | — | openai |
+| [LinkAGI](https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029) | 🟢 Reachable | — | — | Not enabled | — | openai |
+| [Key智API](https://aitokey.top) | 🟢 Reachable | — | — | — | — | — |
+| [Redapi](https://redapi.vip/register) | 🟢 Reachable | $5 | — | — | — | anthropic / openai |
 
 ## Use a listed service
 
