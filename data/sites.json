@@ -2373,7 +2373,7 @@
         "OpenAI 兼容"
       ],
       "highlights": [
-        "DeepSeek 超省版（deepseek-v4.1-flash-eco）不限量免费：不扣余额、不需要充值，每天都能接着用",
+        "DeepSeek 超省版（deepseek-v4.1-flash-eco）不限量免费：不扣余额，不需要充值（余额为负时会被 403 拦下；上游故障时线路可能整条中断）",
         "注册即送 ¥1 试用额度，按实际用量扣；充值后余额全站通用，同一把 Key 不用换",
         "同时提供 Anthropic 与 OpenAI 兼容协议，Claude Code、Cursor、Cherry Studio、ChatBox 都能直连",
         "定价接口免登录可查（hub-api/catalog），模型清单和实时单价公开"
