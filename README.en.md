@@ -6,7 +6,7 @@ A community-maintained directory of AI API free credits, daily check-ins, and co
 
 **[Browse the directory](https://wynx1123.github.io/ai-welfare-hub/)** · [Detailed provider policies in Chinese](README.md) · [Report a correction](https://github.com/wynx1123/ai-welfare-hub/issues)
 
-The directory currently lists **56 services**. It aggregates public information; it does not provide API access or operate the listed services. Some entries are games, tools, or paid gateways with trial offers rather than general-purpose free API services.
+The directory currently lists **57 services**. It aggregates public information; it does not provide API access or operate the listed services. Some entries are games, tools, or paid gateways with trial offers rather than general-purpose free API services.
 
 ## What it does
 
@@ -90,6 +90,7 @@ The amounts below are recorded offers, not promises of current availability. See
 | [LinkAGI](https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029) | 🟢 Reachable | — | — | Not enabled | — | openai |
 | [Key智API](https://aitokey.top) | 🟢 Reachable | — | — | — | — | — |
 | [Redapi](https://redapi.vip/register) | 🟢 Reachable | $5 | — | — | — | anthropic / openai |
+| [水果 API 中转站](https://www.cscxigua.com/workbench.html) | ⚪ Unknown | — | — | — | — | anthropic / openai |
 
 ## Use a listed service
 

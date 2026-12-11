@@ -9,7 +9,7 @@
 
 > 数据快照：2026-12-11 08:49 UTC，由 GitHub Actions 自动抓取更新。
 
-**当前收录 56 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$1387.50**；它不是无条件到账金额，也不代表可提现现金。
+**当前收录 57 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$1387.50**；它不是无条件到账金额，也不代表可提现现金。
 
 本项目面向正在寻找 Claude Code、Codex、Cursor、OpenAI 兼容接口或免费 API 体验额度的用户。站点每 24 小时自动探活，但“在线”只代表探测时入口或公开接口可访问，不保证注册、模型调用、余额发放和上游线路均正常。
 
@@ -82,6 +82,7 @@
 | [LinkAGI](https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029) | 🟢 在线 | — | — | ❌ | openai | 36 |
 | [Key智API](https://aitokey.top) | 🟢 在线 | — | — | — | — | — |
 | [Redapi](https://redapi.vip/register) | 🟢 在线 | $5 | 注册赠送 $5 | — | anthropic / openai | — |
+| [水果 API 中转站](https://www.cscxigua.com/workbench.html) | ⚪ 未知 | — | — | — | anthropic / openai | — |
 
 
 ## 📚 站点速览
@@ -144,6 +145,7 @@
 | [LinkAGI](https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029) | 按量付费 API 中转站 · 进群留言领 5 元体验额度 |
 | [Key智API](https://aitokey.top) | 多模型 API 中转服务 · 新用户注册进群可申请 1 亿 DeepSeek V4.1 Flash Token |
 | [Redapi](https://redapi.vip/register) | 统一 AI API 网关 · 新用户注册联系站长送 $5 站内余额，Anthropic + OpenAI 双协议 |
+| [水果 API 中转站](https://www.cscxigua.com/workbench.html) | 中转站 · 邮箱注册送 ¥1 试用额度，DeepSeek 超省版不限量免费 |
 
 ## 📖 各站政策详解
 
@@ -2576,6 +2578,63 @@ Redapi 是统一 AI API 网关 · 新用户注册联系站长送 $5 站内余额
 **官方社区与联系**
 
 - 官方 QQ 群：894796942
+
+---
+
+### 57. 水果 API 中转站
+
+> 中转站 · 邮箱注册送 ¥1 试用额度，DeepSeek 超省版不限量免费
+
+**白嫖式摘要**
+
+水果 API 中转站 是中转站 · 邮箱注册送 ¥1 试用额度，DeepSeek 超省版不限量免费。DeepSeek 超省版（deepseek-v4.1-flash-eco）不限量免费：不扣余额、不需要充值，每天都能接着用；注册即送 ¥1 试用额度，按实际用量扣；充值后余额全站通用，同一把 Key 不用换。接入方面提供 anthropic / openai 协议入口，具体 Base URL 和模型以登录后的控制台为准。先说清楚一个容易踩的坑：新注册账号的免费额度到账与余额变化，本条目作者用自己的老 Key 无法验证，按站上公示记录。
+
+**服务与特点**
+
+- DeepSeek 超省版（deepseek-v4.1-flash-eco）不限量免费：不扣余额、不需要充值，每天都能接着用
+- 注册即送 ¥1 试用额度，按实际用量扣；充值后余额全站通用，同一把 Key 不用换
+- 同时提供 Anthropic 与 OpenAI 兼容协议，Claude Code、Cursor、Cherry Studio、ChatBox 都能直连
+- 定价接口免登录可查（hub-api/catalog），模型清单和实时单价公开
+
+**注册与领取政策**
+
+- 注册方式：邮箱注册
+- 不需要 GitHub / LinuxDO 账号，不需要邀请码，没有注册天数限制
+- 注册与发验证码前要走一次浏览器端校验挑战，纯脚本直调注册接口会返回「浏览器校验缺失」
+- 该站没有邀请奖励，所有注册链接都没有 aff 参数
+
+**免费额度与续领政策**
+
+- 仓库尚未确认可公开量化的固定免费额度，注册后请以站内余额、套餐与活动页面为准。
+
+可继续获取额度的方式：
+
+- DeepSeek 超省版长期不限量免费，是主要的零成本用法
+
+**接口、模型与接入政策**
+
+- **anthropic**：`https://api.cscxigua.com`
+- **openai**：`https://api.cscxigua.com/v1`
+- Claude（claude-opus-5-5 / claude-sonnet-5-5）、GPT/Codex（gpt-6.2-astra / gpt-6.2-sol）、Gemini（gemini-4-carbon / hydrogen / neon）、DeepSeek（flash-eco 免费、flash-ultrafast 按量）。价格公开接口免登录可查。
+
+**接入步骤（Claude Code）**
+
+Anthropic 协议填根地址，末尾不加 /v1；OpenAI 兼容工具填 /v1
+
+- 在客户工作台注册并用邮箱登录，进入「API 服务 → API Key」新建密钥
+- export ANTHROPIC_BASE_URL=https://api.cscxigua.com
+- export ANTHROPIC_AUTH_TOKEN=你的Key
+- export ANTHROPIC_MODEL=deepseek-v4.1-flash-eco（用免费版时指定）
+- 运行 claude 验证；详细教程见站内 guides/claude-code.html 与 guides/free-deepseek.html
+
+**限制与风险提示**
+
+- 新注册账号的免费额度到账与余额变化，本条目作者用自己的老 Key 无法验证，按站上公示记录
+- DeepSeek 超省版是低价通道，回复速度比极速版慢
+- Claude Code 接入后仍会向 Anthropic 自身地址发起版本检查等非对话请求
+
+**入口**：[注册入口](https://www.cscxigua.com/workbench.html) · [站点首页](https://www.cscxigua.com) · [文档](https://www.cscxigua.com/guides/claude-code.html)
+
 
 ## 🏢 官方免费 API（公益站之外的保底方案）
 
