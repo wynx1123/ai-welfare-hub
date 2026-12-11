@@ -2348,6 +2348,71 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "cscxigua",
+      "name": "水果 API 中转站",
+      "subtitle": "中转站 · 邮箱注册送 ¥1 试用额度，DeepSeek 超省版不限量免费",
+      "credits": {
+        "signup": null,
+        "invite": null,
+        "approx": true
+      },
+      "signupUrl": "https://www.cscxigua.com/workbench.html",
+      "homeUrl": "https://www.cscxigua.com",
+      "docsUrl": "https://www.cscxigua.com/guides/claude-code.html",
+      "statusApi": null,
+      "pricingApi": "https://www.cscxigua.com/hub-api/catalog",
+      "mirrors": [],
+      "tags": [
+        "中转站",
+        "免费额度",
+        "Claude Code",
+        "Codex",
+        "Anthropic 兼容",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "DeepSeek 超省版（deepseek-v4.1-flash-eco）不限量免费：不扣余额、不需要充值，每天都能接着用",
+        "注册即送 ¥1 试用额度，按实际用量扣；充值后余额全站通用，同一把 Key 不用换",
+        "同时提供 Anthropic 与 OpenAI 兼容协议，Claude Code、Cursor、Cherry Studio、ChatBox 都能直连",
+        "定价接口免登录可查（hub-api/catalog），模型清单和实时单价公开"
+      ],
+      "endpoints": {
+        "anthropic": "https://api.cscxigua.com",
+        "openai": "https://api.cscxigua.com/v1"
+      },
+      "register": {
+        "methods": [
+          "邮箱注册"
+        ],
+        "requirements": [
+          "不需要 GitHub / LinuxDO 账号，不需要邀请码，没有注册天数限制",
+          "注册与发验证码前要走一次浏览器端校验挑战，纯脚本直调注册接口会返回「浏览器校验缺失」",
+          "该站没有邀请奖励，所有注册链接都没有 aff 参数"
+        ]
+      },
+      "earnMore": [
+        "DeepSeek 超省版长期不限量免费，是主要的零成本用法"
+      ],
+      "modelsNote": "Claude（claude-opus-5-5 / claude-sonnet-5-5）、GPT/Codex（gpt-6.2-astra / gpt-6.2-sol）、Gemini（gemini-4-carbon / hydrogen / neon）、DeepSeek（flash-eco 免费、flash-ultrafast 按量）。价格公开接口免登录可查。",
+      "setup": {
+        "client": "Claude Code",
+        "note": "Anthropic 协议填根地址，末尾不加 /v1；OpenAI 兼容工具填 /v1",
+        "steps": [
+          "在客户工作台注册并用邮箱登录，进入「API 服务 → API Key」新建密钥",
+          "export ANTHROPIC_BASE_URL=https://api.cscxigua.com",
+          "export ANTHROPIC_AUTH_TOKEN=你的Key",
+          "export ANTHROPIC_MODEL=deepseek-v4.1-flash-eco（用免费版时指定）",
+          "运行 claude 验证；详细教程见站内 guides/claude-code.html 与 guides/free-deepseek.html"
+        ]
+      },
+      "caveats": [
+        "新注册账号的免费额度到账与余额变化，本条目作者用自己的老 Key 无法验证，按站上公示记录",
+        "DeepSeek 超省版是低价通道，回复速度比极速版慢",
+        "Claude Code 接入后仍会向 Anthropic 自身地址发起版本检查等非对话请求"
+      ],
+      "community": []
     }
   ]
 }
