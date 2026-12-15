@@ -2349,5 +2349,26 @@
         "官方 QQ 群：894796942"
       ]
     }
+,
+    {
+      "id": "bohrium",
+      "name": "玻尔科学空间",
+      "subtitle": "北京正规公司 · 可API调用DS4.1F1214模型，对话6次最高得10000光子+一个月会员",
+      "recommended": false,
+      "signupUrl": "https://l.dp-lib.com/7WyCebds",
+      "homeUrl": "https://coding-plan.dp.tech/",
+      "tags": ["注册福利", "邀请福利", "API"],
+      "highlights": [
+        "玻尔科学空间羊毛大鸡蛋，北京正规公司。可API调用DS4.1F1214模型，对话6次，最高得 10000 光子（积分），送一个月会员",
+        "邀请注册后对话6次各得10000光子，邀请光子有效期90天",
+        "API调用领KEY页面：https://coding-plan.dp.tech/"
+      ],
+      "register": {
+        "methods": [],
+        "requirements": ["大家领完记得对话6次才能拿到10000光子"]
+      },
+      "caveats": ["邀请光子有效期90天"],
+      "community": ["master Kung fu 分享"]
+    }
   ]
 }
