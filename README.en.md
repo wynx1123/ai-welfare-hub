@@ -26,7 +26,7 @@ Provider names are kept in their original form. This English overview covers how
 - **Reachable** only means the homepage or a public endpoint responded during a probe. It does not establish that registration, credit delivery, authenticated model calls, or upstream capacity work. WAF challenges and maintenance can affect results.
 - **Referral disclosure:** some registration links include parameters such as aff, ref, code, or i. The registrant and repository maintainer may receive rewards. You can use a provider's homepage instead if you prefer, but referral-specific offers may then be unavailable.
 
-> Public-endpoint snapshot: 2026-12-14T07:20:10.562Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
+> Public-endpoint snapshot: 2026-12-15T13:38:08.451Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
 
 ## Provider snapshot
 
@@ -74,7 +74,7 @@ The amounts below are recorded offers, not promises of current availability. See
 | [V-API 公益站](https://v-api.de5.net/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [聚合 API（aiyiwei）](https://aiyiwei.vip/register) | 🟢 Reachable | — | — | Amount unconfirmed | — | openai / anthropic |
 | [api456 公益站](https://api456.me/register) | 🟢 Reachable | 20 points | — | Amount unconfirmed | — | openai / anthropic |
-| [露娜](https://freeapi.site/register) | 🔴 Unreachable | — | — | — | — | openai / anthropic |
+| [露娜](https://freeapi.site/register) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [词元枢阁 Token Nexus](https://api.aisz.mom/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [cheap](https://api.cheapcodex.online/register) | 🟢 Reachable | $20 | — | — | — | openai |
 | [HLOOL API](https://api.hlool.top/register) | 🟢 Reachable | — | — | Amount unconfirmed | — | openai / anthropic |
