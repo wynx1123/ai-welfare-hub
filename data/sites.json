@@ -2352,7 +2352,7 @@
     {
       "id": "cscxigua",
       "name": "水果 API 中转站",
-      "subtitle": "中转站 · 邮箱注册送 ¥1 试用额度，DeepSeek 超省版不限量免费",
+      "subtitle": "按量计费的中转站 · 新注册不赠送额度、无免费模型，预付余额按实际 token 用量扣费，支持支付宝在线充值",
       "credits": {
         "signup": null,
         "invite": null,
@@ -2366,17 +2366,19 @@
       "mirrors": [],
       "tags": [
         "中转站",
-        "免费额度",
+        "按量计费",
+        "邀请奖励",
         "Claude Code",
         "Codex",
         "Anthropic 兼容",
         "OpenAI 兼容"
       ],
       "highlights": [
-        "DeepSeek 超省版（deepseek-v4.1-flash-eco）不限量免费：不扣余额，不需要充值（余额为负时会被 403 拦下；上游故障时线路可能整条中断；高并发会被 429 gateway_queue_full 排队挡下）",
-        "注册即送 ¥1 试用额度，按实际用量扣；充值后余额全站通用，同一把 Key 不用换",
+        "全站模型按实际 token 用量从预付美元余额扣费，包括最便宜的 DeepSeek 超省版 1214（deepseek-v4.1-flash-eco，输入 $0.036 / 输出 $0.144 / 缓存读 $0.00072 每百万 token，为官方参考价 $0.30/$1.20/$0.006 的 1.2 折、省 88%）；新注册不赠送额度，没有免费额度、免费模型或试用额度",
+        "充值五档 $1/$5/$10/$20/$50 对应 ¥6.8/¥34/¥68/¥136/¥340（¥6.8 = $1），余额全模型通用、不过期；工作台「API 余额与充值」下单后支持支付宝在线付款（官方文档流程：确认支付后才扣款，付款后到「API 订单」领取卡密并充入余额；以站内页面当时说明为准）",
         "同时提供 Anthropic 与 OpenAI 兼容协议，Claude Code、Cursor、Cherry Studio、ChatBox 都能直连",
-        "定价接口免登录可查（hub-api/catalog），模型清单和实时单价公开"
+        "邀请返利：好友通过专属链接注册后，每次 API 充值确认到账，普通用户可得好友实付金额的 5%（赠送额度不计入，仅限直接邀请，每位好友只能绑定一位邀请人，可向客服申请更高比例）",
+        "定价接口免登录可查（hub-api/catalog），模型清单、实时单价与支付渠道公开；本条目内容核对时间 2026-12-17，以官网当时口径为准"
       ],
       "endpoints": {
         "anthropic": "https://api.cscxigua.com",
@@ -2389,26 +2391,30 @@
         "requirements": [
           "不需要 GitHub / LinuxDO 账号，不需要邀请码，没有注册天数限制",
           "注册与发验证码前要走一次浏览器端校验挑战，纯脚本直调注册接口会返回「浏览器校验缺失」",
-          "该站没有邀请奖励，所有注册链接都没有 aff 参数"
+          "新注册不赠送额度，每个公网 IP 限注册一个商城账号；已获赠的历史体验额度仍可用于全部在售模型，按实际用量扣减",
+          "注册链接不带邀请参数；邀请返利走专属链接：好友通过你的专属链接注册后，每次 API 充值确认到账可获返利，仅限直接邀请，每位好友只能绑定一位邀请人"
         ]
       },
       "earnMore": [
-        "DeepSeek 超省版长期不限量免费，是主要的零成本用法"
+        "邀请返利：好友通过专属链接注册后，每次 API 充值确认到账，普通用户可得好友实付金额的 5%（赠送额度不计入，仅限直接邀请，每位好友只能绑定一位邀请人，可向客服申请更高比例）"
       ],
-      "modelsNote": "Claude（claude-opus-5-5 / claude-sonnet-5-5）、GPT/Codex（gpt-6.2-astra / gpt-6.2-sol）、Gemini（gemini-4-carbon / hydrogen / neon）、DeepSeek（flash-eco 免费、flash-ultrafast 按量）。价格公开接口免登录可查。",
+      "modelsNote": "Claude（claude-opus-5-5 / claude-sonnet-5-5）、GPT/Codex（gpt-6.3-astra / gpt-6.2-sol）、Gemini（gemini-4-carbon / hydrogen / neon）、DeepSeek（flash-eco / flash-ultrafast）。全站模型均按实际 token 用量从预付美元余额扣费，无免费模型；价格公开接口免登录可查。",
       "setup": {
         "client": "Claude Code",
         "note": "Anthropic 协议填根地址，末尾不加 /v1；OpenAI 兼容工具填 /v1",
         "steps": [
           "在客户工作台注册并用邮箱登录，进入「API 服务 → API Key」新建密钥",
+          "先到「API 余额与充值」充值（$1 起、¥6.8 = $1，支持支付宝在线付款；新注册不赠送额度，余额到 0 或为负时请求会返回 403 INSUFFICIENT_BALANCE）",
           "export ANTHROPIC_BASE_URL=https://api.cscxigua.com",
           "export ANTHROPIC_AUTH_TOKEN=你的Key",
-          "export ANTHROPIC_MODEL=deepseek-v4.1-flash-eco（用免费版时指定）",
+          "export ANTHROPIC_MODEL=deepseek-v4.1-flash-eco（要用价格最低的 DeepSeek 超省版时指定；同样按实际用量从余额扣费）",
           "运行 claude 验证；详细教程见站内 guides/claude-code.html 与 guides/free-deepseek.html"
         ]
       },
       "caveats": [
-        "新注册账号的免费额度到账与余额变化，本条目作者用自己的老 Key 无法验证，按站上公示记录",
+        "新注册不赠送额度，也没有免费额度、免费模型或试用额度，使用前需要先充值；已获赠的历史体验额度仍可用于全部在售模型，按实际用量扣减",
+        "余额到 0 或为负时请求会返回 403 INSUFFICIENT_BALANCE（超省版同样被拦）；高并发会被 429 gateway_queue_full 排队挡下；上游故障时线路可能整条返回 503",
+        "充值后 7 个自然日内可就尚未消耗的实付余额申请退款（已消耗的 token / 生图费用及免费赠送体验额度不退）：用注册邮箱发邮件附订单号，2 个工作日内审核回复，原路退回；详见 https://www.cscxigua.com/refund.html",
         "该站同时经营官方订阅代充与长沙酒吧预约，API 只是其中一项业务；这里只记录 API 部分",
         "DeepSeek 超省版是低价通道，回复速度比极速版慢",
         "Claude Code 接入后仍会向 Anthropic 自身地址发起版本检查等非对话请求"
