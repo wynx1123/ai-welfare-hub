@@ -26,7 +26,7 @@ Provider names are kept in their original form. This English overview covers how
 - **Reachable** only means the homepage or a public endpoint responded during a probe. It does not establish that registration, credit delivery, authenticated model calls, or upstream capacity work. WAF challenges and maintenance can affect results.
 - **Referral disclosure:** some registration links include parameters such as aff, ref, code, or i. The registrant and repository maintainer may receive rewards. You can use a provider's homepage instead if you prefer, but referral-specific offers may then be unavailable.
 
-> Public-endpoint snapshot: 2026-12-17T21:42:05.336Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
+> Public-endpoint snapshot: 2026-12-18T21:29:56.220Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
 
 ## Provider snapshot
 
@@ -42,7 +42,7 @@ The amounts below are recorded offers, not promises of current availability. See
 | [维云](https://vsllm.com/register?aff=Aci9) | 🟢 Reachable | — | — | Amount unconfirmed | — | anthropic / openai |
 | [DoCode](https://docode.cc/register?aff=7bWb) | 🟢 Reachable | ~$300 | ~$60 | Not enabled | — | anthropic / openai |
 | [TrueSOTA](https://true-sota.com/register?aff=8DTJUTUBJNE3) | 🟢 Reachable | $0 | $20 | $0 | — | openai |
-| [幻城网安](https://api.hcnsec.cn/sign-up?aff=zDqY) | 🔴 Unreachable | — | — | Amount unconfirmed | — | anthropic / openai |
+| [幻城网安](https://api.hcnsec.cn/sign-up?aff=zDqY) | 🟢 Reachable | — | — | Amount unconfirmed | — | anthropic / openai |
 | [Vyce AI](https://vyceai.com/signup?ref=VYCE_HZ3N7M) | 🔴 Unreachable | — | ~$10 | — | — | openai |
 | [ChatAnywhere](https://chatanywhere.tech/) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [Long的AI](https://aaawinn.xyz/sign-up?aff=cspn) | 🟢 Reachable | $5 | — | Not enabled | — | openai / anthropic |
