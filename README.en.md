@@ -26,7 +26,7 @@ Provider names are kept in their original form. This English overview covers how
 - **Reachable** only means the homepage or a public endpoint responded during a probe. It does not establish that registration, credit delivery, authenticated model calls, or upstream capacity work. WAF challenges and maintenance can affect results.
 - **Referral disclosure:** some registration links include parameters such as aff, ref, code, or i. The registrant and repository maintainer may receive rewards. You can use a provider's homepage instead if you prefer, but referral-specific offers may then be unavailable.
 
-> Public-endpoint snapshot: 2026-12-18T21:29:56.220Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
+> Public-endpoint snapshot: 2026-12-19T20:47:35.877Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
 
 ## Provider snapshot
 
@@ -83,7 +83,7 @@ The amounts below are recorded offers, not promises of current availability. See
 | [GGBOOM 公益站](https://ai.qaq.al/) | 🟢 Reachable | — | — | — | — | — |
 | [NovAI](https://aiapi-pro.com/register) | 🟢 Reachable | $2 | $0 | $0 | — | openai |
 | [Impact Relay](https://impact-relay.com/sign-up) | 🟢 Reachable | — | — | — | — | openai / anthropic |
-| [星河AI-key](https://key.x-dun.com/register) | 🟢 Reachable | — | — | — | — | openai |
+| [星河AI-key](https://key.x-dun.com/register) | 🔴 Unreachable | — | — | — | — | openai |
 | [YisamaAPI](https://api.yisama.asia/register) | 🟢 Reachable | $1 | — | Amount unconfirmed | — | openai |
 | [北洛API](https://beiluoxi.xyz/) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [OpenCSG](https://opencsg.com) | 🟢 Reachable | — | — | — | — | openai |
