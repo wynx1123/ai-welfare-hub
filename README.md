@@ -7,7 +7,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/wynx1123/ai-welfare-hub?style=social)](https://github.com/wynx1123/ai-welfare-hub/stargazers)
 [![Live Status](https://img.shields.io/badge/%E6%8E%A2%E6%B4%BB-%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0-brightgreen)](https://wynx1123.github.io/ai-welfare-hub/)
 
-> 数据快照：2026-12-19 20:47 UTC，由 GitHub Actions 自动抓取更新。
+> 数据快照：2026-12-20 20:59 UTC，由 GitHub Actions 自动抓取更新。
 
 **当前收录 56 个站点**。按“注册奖励 + 邀请奖励 + 当日签到”的登记口径，美元计价站首日理论上限合计约 **$1387.50**；它不是无条件到账金额，也不代表可提现现金。
 
@@ -31,7 +31,7 @@
 | [肖恩Ai](https://free.supxh.xin/register?code=FKGTEA) | 🟢 在线 | ~7000 积分 | 注册赠送 5000 积分 + 每日签到 2000 积分 | ✅ 2000 积分 | — | — |
 | [SeekAI](https://seekai.cc/sign-up?aff=jVlv) | 🔴 离线 | — | — | — | — | — |
 | [NOFX](https://nofx.one/zh-CN/sign-in?ref=1B51CYR5) | 🟢 在线 | 30 积分 | 注册赠送 20 积分 + 邀请奖励 5 积分 + 每日签到 5 积分 | ✅ 5 积分 | — | — |
-| [维云](https://vsllm.com/register?aff=Aci9) | 🟢 在线 | — | — | ✅ 金额待确认 | anthropic / openai | 68 |
+| [维云](https://vsllm.com/register?aff=Aci9) | 🟢 在线 | — | — | ✅ 金额待确认 | anthropic / openai | 67 |
 | [DoCode](https://docode.cc/register?aff=7bWb) | 🟢 在线 | ~$360 | 注册赠送 $300 + 邀请奖励 $60 | ❌ | anthropic / openai | — |
 | [TrueSOTA](https://true-sota.com/register?aff=8DTJUTUBJNE3) | 🟢 在线 | $20 | 注册赠送 $0 + 邀请奖励 $20 + 每日签到 $0 | ✅ $0 | openai | — |
 | [幻城网安](https://api.hcnsec.cn/sign-up?aff=zDqY) | 🟢 在线 | — | — | ✅ 金额待确认 | anthropic / openai | — |
@@ -67,7 +67,7 @@
 | [聚合 API（aiyiwei）](https://aiyiwei.vip/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 0 |
 | [api456 公益站](https://api456.me/register) | 🟢 在线 | 20 积分 | 注册赠送 20 积分 | ✅ 金额待确认 | openai / anthropic | 37 |
 | [露娜](https://freeapi.site/register) | 🟢 在线 | — | — | — | openai / anthropic | — |
-| [词元枢阁 Token Nexus](https://api.aisz.mom/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 30 |
+| [词元枢阁 Token Nexus](https://api.aisz.mom/register) | 🟢 在线 | — | — | ❌ | openai / anthropic | 31 |
 | [cheap](https://api.cheapcodex.online/register) | 🟢 在线 | $20 | 注册赠送 $20 | — | openai | — |
 | [HLOOL API](https://api.hlool.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 23 |
 | [Huainova](https://ai.huaibao.top/register) | 🟢 在线 | — | — | ✅ 金额待确认 | openai / anthropic | 0 |
@@ -76,7 +76,7 @@
 | [NovAI](https://aiapi-pro.com/register) | 🟢 在线 | $2 | 注册赠送 $2 + 邀请奖励 $0 + 每日签到 $0 | ✅ $0 | openai | — |
 | [Impact Relay](https://impact-relay.com/sign-up) | 🟢 在线 | — | — | — | openai / anthropic | 29 |
 | [星河AI-key](https://key.x-dun.com/register) | 🔴 离线 | — | — | — | openai | — |
-| [YisamaAPI](https://api.yisama.asia/register) | 🟢 在线 | $1 | 注册赠送 $1 | ✅ 金额待确认 | openai | 51 |
+| [YisamaAPI](https://api.yisama.asia/register) | 🔴 离线 | $1 | 注册赠送 $1 | ✅ 金额待确认 | openai | 51 |
 | [北洛API](https://beiluoxi.xyz/) | 🟢 在线 | — | — | — | openai / anthropic | — |
 | [OpenCSG](https://opencsg.com) | 🟢 在线 | — | — | — | openai | — |
 | [LinkAGI](https://api.linktoagi.com/sign-up?utm_source=ai-welfare-hub&utm_medium=directory&utm_campaign=trial_20261029) | 🟢 在线 | — | — | ❌ | openai | 37 |
