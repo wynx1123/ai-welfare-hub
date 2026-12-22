@@ -26,7 +26,7 @@ Provider names are kept in their original form. This English overview covers how
 - **Reachable** only means the homepage or a public endpoint responded during a probe. It does not establish that registration, credit delivery, authenticated model calls, or upstream capacity work. WAF challenges and maintenance can affect results.
 - **Referral disclosure:** some registration links include parameters such as aff, ref, code, or i. The registrant and repository maintainer may receive rewards. You can use a provider's homepage instead if you prefer, but referral-specific offers may then be unavailable.
 
-> Public-endpoint snapshot: 2026-12-21T23:58:13.210Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
+> Public-endpoint snapshot: 2026-12-22T22:41:21.817Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
 
 ## Provider snapshot
 
@@ -53,7 +53,7 @@ The amounts below are recorded offers, not promises of current availability. See
 | [DeadlySignal API](https://myapi.creitingameplays.com/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [Future Hub](https://api.futureppo.top/register) | 🟢 Reachable | — | — | ~$20 | — | openai / anthropic |
 | [Liminality](https://beizhi.dedyn.io/register) | 🟢 Reachable | — | — | ~100 points | — | openai / anthropic |
-| [初叶 Furry API](https://ai.chuyel.top/sign-up) | 🟢 Reachable | — | — | ~10 points | — | openai / anthropic |
+| [初叶 Furry API](https://ai.chuyel.top/sign-up) | 🔴 Unreachable | — | — | ~10 points | — | openai / anthropic |
 | [KiosAPI](https://kiosapi.com/sign-up) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [君の公益](https://muyuan.do/) | 🟢 Reachable | — | — | — | — | openai |
 | [S3AI API](https://ai.furry.vg/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
