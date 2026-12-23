@@ -2348,6 +2348,51 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "iagent",
+      "name": "iAgent",
+      "subtitle": "按量计费的 API 中转站，登录后进群可领 3 元人民币额度",
+      "recommended": false,
+      "credits": {},
+      "signupUrl": "https://ai.iagent.dev/register",
+      "homeUrl": "https://ai.iagent.dev/",
+      "docsUrl": "https://ai.iagent.dev/docs/keys",
+      "tags": [
+        "进群领额度",
+        "付费中转",
+        "Codex",
+        "Claude Code"
+      ],
+      "highlights": [
+        "免费注册，站内查看进群入口，领取无需充值",
+        "Codex 使用 OpenAI Responses，Claude Code 使用 Anthropic Messages"
+      ],
+      "endpoints": {
+        "anthropic": "https://ai.iagent.dev",
+        "openai": "https://ai.iagent.dev/v1"
+      },
+      "register": {
+        "methods": [
+          "邮箱注册"
+        ],
+        "requirements": [
+          "需进群后领取，注册时不会自动发放"
+        ]
+      },
+      "modelsNote": "支持 GPT 和 Claude 系列，按模型、分组及用量计费。",
+      "setup": {
+        "client": "Codex / Claude Code",
+        "steps": [
+          "登录后选择分组并创建 API 令牌",
+          "按对应客户端的接入指南配置令牌与接口地址",
+          "发出首个请求后在用量记录中核对扣费"
+        ]
+      },
+      "caveats": [
+        "3 元为有领取条件的人民币额度，不计入注册自动赠送或每日签到。",
+        "可用型号和价格随令牌分组变化，调用前请核对分组。"
+      ]
     }
   ]
 }
