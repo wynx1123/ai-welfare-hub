@@ -26,7 +26,7 @@ Provider names are kept in their original form. This English overview covers how
 - **Reachable** only means the homepage or a public endpoint responded during a probe. It does not establish that registration, credit delivery, authenticated model calls, or upstream capacity work. WAF challenges and maintenance can affect results.
 - **Referral disclosure:** some registration links include parameters such as aff, ref, code, or i. The registrant and repository maintainer may receive rewards. You can use a provider's homepage instead if you prefer, but referral-specific offers may then be unavailable.
 
-> Public-endpoint snapshot: 2026-12-23T22:29:32.492Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
+> Public-endpoint snapshot: 2026-12-24T22:25:16.177Z. This is the latest recorded probe time, not the time you opened this README. Failed probes may retain older metadata.
 
 ## Provider snapshot
 
@@ -43,7 +43,7 @@ The amounts below are recorded offers, not promises of current availability. See
 | [DoCode](https://docode.cc/register?aff=7bWb) | 🟢 Reachable | ~$300 | ~$60 | Not enabled | — | anthropic / openai |
 | [TrueSOTA](https://true-sota.com/register?aff=8DTJUTUBJNE3) | 🟢 Reachable | $0 | $20 | $0 | — | openai |
 | [幻城网安](https://api.hcnsec.cn/sign-up?aff=zDqY) | 🟢 Reachable | — | — | Amount unconfirmed | — | anthropic / openai |
-| [Vyce AI](https://vyceai.com/signup?ref=VYCE_HZ3N7M) | 🔴 Unreachable | — | ~$10 | — | — | openai |
+| [Vyce AI](https://vyceai.com/signup?ref=VYCE_HZ3N7M) | 🟢 Reachable | — | ~$10 | — | — | openai |
 | [ChatAnywhere](https://chatanywhere.tech/) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [Long的AI](https://aaawinn.xyz/sign-up?aff=cspn) | 🟢 Reachable | $5 | — | Not enabled | — | openai / anthropic |
 | [LiveLove AI](https://livelove.dev/register) | 🔴 Unreachable | $1 | — | — | — | openai / anthropic |
@@ -52,11 +52,11 @@ The amounts below are recorded offers, not promises of current availability. See
 | [白嫖福利站](https://ai.baipiao.co/) | 🟢 Reachable | — | — | — | — | — |
 | [DeadlySignal API](https://myapi.creitingameplays.com/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [Future Hub](https://api.futureppo.top/register) | 🟢 Reachable | — | — | ~$20 | — | openai / anthropic |
-| [Liminality](https://beizhi.dedyn.io/register) | 🔴 Unreachable | — | — | ~100 points | — | openai / anthropic |
+| [Liminality](https://beizhi.dedyn.io/register) | 🟢 Reachable | — | — | ~100 points | — | openai / anthropic |
 | [初叶 Furry API](https://ai.chuyel.top/sign-up) | 🟢 Reachable | — | — | ~10 points | — | openai / anthropic |
 | [KiosAPI](https://kiosapi.com/sign-up) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
 | [君の公益](https://muyuan.do/) | 🟢 Reachable | — | — | — | — | openai |
-| [S3AI API](https://ai.furry.vg/register) | 🟢 Reachable | — | — | Not enabled | — | openai / anthropic |
+| [S3AI API](https://ai.furry.vg/register) | 🔴 Unreachable | — | — | Not enabled | — | openai / anthropic |
 | [免费 ChatGPT API](https://free.v36.cm/register) | 🟢 Reachable | — | — | — | — | openai / anthropic |
 | [bmapi 公益站](https://bmapi.020212.xyz/) | 🟢 Reachable | — | — | 100 points | — | openai / anthropic |
 | [Grox](https://www.mcgrox.top/register) | 🟢 Reachable | ~$100 | — | — | — | openai |
