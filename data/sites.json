@@ -2348,6 +2348,60 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "origincoder",
+      "name": "OriginCoder",
+      "subtitle": "海外/国内双入口多模型 API 中转 · GPT Pro 低倍率按量付费 + deepseek-v4.1-flash 长期免费通道",
+      "recommended": false,
+      "signupUrl": "https://origincoder.com/register",
+      "homeUrl": "https://origincoder.com/",
+      "mirrors": [
+        {
+          "label": "国内访问入口",
+          "homeUrl": "https://cn.origincoder.com/",
+          "signupUrl": "https://cn.origincoder.com/register"
+        }
+      ],
+      "tags": [
+        "中转站",
+        "免费分组",
+        "OpenAI 兼容",
+        "Anthropic 兼容",
+        "GPT",
+        "Claude",
+        "DeepSeek",
+        "Gemini"
+      ],
+      "highlights": [
+        "海外（origincoder.com）与国内（cn.origincoder.com）双入口直连，兼容 OpenAI（Codex / Cursor / SDK）与 Anthropic（Claude Code）协议",
+        "付费按量支持多档分组：GPT Pro 常用分组倍率 0.15×–0.35×（稳定 85 缓存 0.15× / 企业线路 0.25× / UltraFast 0.35×），同步覆盖 Claude / Gemini / Grok / DeepSeek / GLM / MiniMax 等共 43 个模型",
+        "长期提供 deepseek-v4.1-flash（DeepSeek Flash）零费用（$0/$0）免费 API 渠道，免绑卡、免预充，面向在校学生、过渡期开发者、独立开发者及初创团队",
+        "公开模型广场（/model-plaza）及无鉴权 JSON 接口（/api/v1/model-plaza）可查全部分组与单价"
+      ],
+      "endpoints": {
+        "openai": "https://origincoder.com/v1",
+        "anthropic": "https://origincoder.com"
+      },
+      "register": {
+        "methods": [
+          "邮箱注册"
+        ],
+        "requirements": [
+          "注册不赠送全站免费额度，无每日签到；使用免费 deepseek-v4.1-flash 无需绑卡或预充",
+          "付费模型（GPT Pro / Claude / Gemini / Grok 等）按 Token 从充值余额扣费"
+        ]
+      },
+      "modelsNote": "公开接口（GET https://origincoder.com/api/v1/model-plaza 与 https://cn.origincoder.com/api/v1/model-plaza）共列 43 个模型（覆盖 OpenAI / Anthropic / Gemini / Grok / DeepSeek / GLM / MiniMax）；仅 deepseek-v4.1-flash 在免费分组下零费用可用，其余分组按倍率与 Token 计费。",
+      "caveats": [
+        "仅指定模型（deepseek-v4.1-flash）提供长期免费通道，并非全站免费，也不提供注册赠额或每日签到",
+        "免费通道为共享容量，请合理使用，禁止脚本刷量或高频自动化调用",
+        "国内访问建议使用镜像入口 https://cn.origincoder.com/ 与对应 Base URL https://cn.origincoder.com/v1",
+        "本条目为运营方自荐，模型倍率与免费分组规则以官网模型广场实时展示为准"
+      ],
+      "community": [
+        "GitHub 组织: https://github.com/origincoder-org"
+      ]
     }
   ]
 }
