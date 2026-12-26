@@ -2348,6 +2348,59 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "droprouter",
+      "name": "DropRouter",
+      "subtitle": "预付费多模型 API · 注册送 $1 额度，全部模型可用，无需绑卡",
+      "recommended": false,
+      "credits": {
+        "signup": 1,
+        "invite": null,
+        "dailyCheckin": null,
+        "approx": false
+      },
+      "signupUrl": "https://droprouter.com/",
+      "homeUrl": "https://droprouter.com",
+      "docsUrl": "https://droprouter.com/docs",
+      "mirrors": [],
+      "tags": [
+        "聚合网关",
+        "注册送额度",
+        "Claude",
+        "GPT",
+        "Gemini",
+        "DeepSeek",
+        "OpenAI 兼容",
+        "Anthropic 兼容"
+      ],
+      "highlights": [
+        "新账号验证邮箱后获得 $1 额度，可用于任意模型，包括图片和视频模型，无需绑卡",
+        "同一把 Key 支持 OpenAI Chat Completions、OpenAI Responses 和 Anthropic Messages 三种请求格式",
+        "GET /v1/models 无需 Key 即可查看公开目录与逐模型价格"
+      ],
+      "endpoints": {
+        "openai": "https://droprouter.com/v1",
+        "anthropic": "https://droprouter.com"
+      },
+      "register": {
+        "methods": [
+          "Google 登录",
+          "邮箱"
+        ],
+        "requirements": [
+          "需验证邮箱；每人、每个浏览器、每个网络限领一次"
+        ]
+      },
+      "earnMore": [
+        "注册即送 $1 额度（一次性）"
+      ],
+      "caveats": [
+        "本站为商业预付费 API，非公益站：没有每日签到，也没有长期免费模型",
+        "$1 额度有效期 7 天，首次充值后失效；总名额 100 个，领完即止",
+        "单次请求的最高费用若超过剩余额度会被拒绝，因此部分视频请求可能无法用赠送额度完成",
+        "请求会转发给第三方供应商，与模型厂商没有隶属关系；敏感数据请勿上传"
+      ]
     }
   ]
 }
