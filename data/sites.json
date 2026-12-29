@@ -2348,6 +2348,48 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "vooqi-api",
+      "name": "伍六七API（Vooqi）",
+      "subtitle": "按量付费的多模型 API 中转 · 签到奖励细则待确认",
+      "recommended": false,
+      "signupUrl": "https://vooqi.xyz/register",
+      "homeUrl": "https://vooqi.xyz/",
+      "docsUrl": "https://vooqi.xyz/docs/",
+      "tags": [
+        "API 中转",
+        "按量付费",
+        "OpenAI 兼容",
+        "Anthropic"
+      ],
+      "highlights": [
+        "提供 GPT、Claude、Gemini 等模型 API 接入，兼容 OpenAI 与 Anthropic 协议",
+        "公开提供接入文档、模型分组与价格页，具体模型和计费以页面为准",
+        "运营者称提供签到系统；奖励金额、单位、条件及是否无需充值可用均未核实"
+      ],
+      "endpoints": {
+        "openai": "https://vooqi.xyz/v1",
+        "anthropic": "https://vooqi.xyz"
+      },
+      "register": {
+        "methods": [
+          "邮箱 + 密码"
+        ],
+        "requirements": [
+          "公开注册页提供邮箱、密码、确认密码及可选优惠码字段；未创建账户核验完整注册流程"
+        ]
+      },
+      "modelsNote": "模型、分组和计费见 https://vooqi.xyz/model-plaza?embedded=1；公开展示不等于已独立验证实际模型调用或上游身份",
+      "caveats": [
+        "这是按量付费的商业中转服务；注册赠额、免费模型及无需充值可用的额度未核实",
+        "签到系统为运营者自述，未核实奖励数额、计价单位、领取资格、有效期和适用模型；未计入免费额度合计",
+        "运营者提供的信息为 1 元起充、支持开票；站内余额与人民币的换算未核实，请以实际充值和计费页面为准"
+      ],
+      "community": [
+        "联系邮箱：2156941059@qq.com",
+        "QQ：2156941059"
+      ]
     }
   ]
 }
