@@ -2348,6 +2348,57 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "badanmu-ai",
+      "name": "巴旦木AI中转",
+      "subtitle": "稳定低价大模型API中转站 · 新人注册领1元测试金，号池溯源公开、智商监控自动踢降智号",
+      "recommended": false,
+      "credits": {
+        "signup": 1,
+        "approx": false
+      },
+      "signupUrl": "https://bdm.gpt.mk/r/GUZC7A7P3CH4",
+      "homeUrl": "https://bdm.gpt.mk",
+      "tags": [
+        "中转站",
+        "注册送额度",
+        "Anthropic 兼容",
+        "OpenAI 兼容",
+        "Claude",
+        "GPT",
+        "Gemini"
+      ],
+      "highlights": [
+        "新人注册领1元测试金，¥1=$1余额，GPT特价组0.04x、Claude Max 0.80x",
+        "号池溯源实时公开、每小时智商监控自动踢降智号",
+        "385+模型一个接口兼容OpenAI/Anthropic/Gemini，Claude Code/Codex/Cursor一键配置",
+        "邀请返利6%起，详细介绍见 https://github.com/B1ndNesy-Zz/badanmu-ai-api"
+      ],
+      "endpoints": {
+        "anthropic": "https://api-bdm.gpt.mk",
+        "openai": "https://api-bdm.gpt.mk/v1"
+      },
+      "register": {
+        "methods": [
+          "邮箱注册"
+        ],
+        "requirements": [
+          "新人注册领1元测试金，具体以站内展示为准"
+        ]
+      },
+      "earnMore": [
+        "邀请返利6%起（登录后见站内邀请页规则）"
+      ],
+      "caveats": [
+        "1元测试金为站内余额（¥1=$1余额），不是现金也不代表等值美元",
+        "分组倍率与模型单价以站内最新展示为准"
+      ],
+      "community": [
+        "客服 QQ：2025410401",
+        "官方 QQ 群：554610578",
+        "微信：B1ndNesyZz"
+      ]
     }
   ]
 }
