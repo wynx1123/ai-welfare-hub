@@ -2346,8 +2346,5 @@
         "模型广场暂未对外开放公开浏览，具体分组倍率与模型单价以登录后站内展示为准"
       ],
       "community": [
-        "官方 QQ 群：894796942"
-      ]
-    }
-  ]
+        "官方 QQ 群：894796942"]}, {"id": "azyun", "name": "AzYun", "subtitle": "统一 AI 模型 API 网关 · 一个标准 API 协议接入 OpenAI、Claude、Gemini 等模型，按量付费（官方价×1.5），新用户 $0.10 一次性注册赠额", "recommended": false, "credits": {"signup": 0.1, "invite": null, "dailyCheckin": 0, "approx": false}, "signupUrl": "https://www.azyun.com", "homeUrl": "https://www.azyun.com", "tags": ["中转站", "注册送额度", "OpenAI 兼容", "Claude", "GPT", "Gemini"], "highlights": ["新用户 $0.10 一次性注册赠额（one-time signup credit / trial credits）", "一个标准 API 协议接入 OpenAI、Claude、Gemini 等模型", "无持续免费档、无每日签到福利；赠额用完后按量付费（pay-as-you-go，官方价×1.5）"], "endpoints": {"openai": "https://www.azyun.com"}, "register": {"methods": [], "requirements": []}, "earnMore": [], "caveats": ["$0.10 为一次性注册赠额，不是持续免费档（no recurring free tier / not freemium），无每日签到福利", "按量付费（pay-as-you-go，官方价×1.5）"], "community": []} ]
 }
