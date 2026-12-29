@@ -2348,6 +2348,27 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+  {
+      "id": "hey-momo",
+      "name": "Hey Momo",
+      "subtitle": "个人 AI 助手（网页/App，无 API）· 每周免费 5000 万 tokens，邀请双方各得 5000 万 Bonus",
+      "recommended": false,
+      "signupUrl": "https://hey-momo.com/join/LF0gWIu8UCKdKg79qd_WfK6K92_aja3CXFtAGZ_pINo",
+      "homeUrl": "https://hey-momo.com",
+      "tags": ["AI 助手", "注册送额度", "邀请奖励", "免费额度"],
+      "highlights": ["每周免费 5000 万 tokens，周一 00:00 刷新、不结转", "通过邀请链接注册并开始聊天后，邀请双方各得 5000 万 Bonus，永不过期（每周最多邀 20 人）", "官网首页只有候补名单，走邀请链接可直接注册；邮箱验证码注册，不绑卡"],
+      "caveats": ["披露：signupUrl 为投稿者本人的邀请链接，通过它注册双方都会获得奖励", "Hey Momo 为个人 AI 助手（网页/App），无 API，不能直连 Claude Code / Codex", "每周免费额度周一 00:00 刷新、不结转；规则以站内公示为准（2026-12-21 实测）"]
     }
-  ]
-}
+
+
+
+
+
+
+
+
+
+
+
+]}
