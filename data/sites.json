@@ -2348,6 +2348,54 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "helstare",
+      "name": "Helstare（舵星）",
+      "subtitle": "公益中转站 · Free 分组约 95 个模型免费调用，签到送余额",
+      "credits": {
+        "signup": 0,
+        "invite": 0,
+        "dailyCheckin": 0.5,
+        "approx": true
+      },
+      "signupUrl": "https://api.star-mc.top",
+      "homeUrl": "https://api.star-mc.top",
+      "pricingApi": "https://api.star-mc.top/api/pricing",
+      "tags": [
+        "公益站",
+        "免费额度",
+        "每日签到",
+        "Claude Code",
+        "Codex"
+      ],
+      "highlights": [
+        "Free 分组倍率 ×0，约 95 个模型免费调用（GPT / Claude / Gemini / DeepSeek / GLM / Kimi / Qwen 等）",
+        "QQ / Telegram 机器人每日签到随机送 $0.00000001–$0.5 余额，还有概率获得免费抽奖次数",
+        "公开定价接口 /api/pricing 可未登录读取，分组倍率与模型价格透明"
+      ],
+      "endpoints": {
+        "anthropic": "https://api.star-mc.top",
+        "openai": "https://api.star-mc.top/v1"
+      },
+      "register": {
+        "methods": [
+          "邮箱注册",
+          "GitHub OAuth",
+          "Google OAuth",
+          "LinuxDO OAuth"
+        ],
+        "requirements": [
+          "Free 分组需加入 QQ 群 578463616 绑定账号并升级解锁，注册后不会自动开通"
+        ]
+      },
+      "caveats": [
+        "免费线路高峰时可能限流（429），模型会上下线轮换，不保证每个模型随时可用",
+        "请勿多开小号、刷签到或高频压测，异常账号可能被取消 Free 资格"
+      ],
+      "community": [
+        "QQ 群：578463616"
+      ]
     }
   ]
 }
