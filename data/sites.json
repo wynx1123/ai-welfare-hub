@@ -2348,6 +2348,72 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "xingchi",
+      "name": "星驰API",
+      "subtitle": "公益中转站 · 注册送 1000 额度，每日签到 300",
+      "recommended": false,
+      "credits": {
+        "signup": 1000,
+        "invite": null,
+        "dailyCheckin": 300,
+        "approx": false,
+        "unit": "point"
+      },
+      "signupUrl": "https://xingchiapi.com/register?aff=2UM5BVMRCRQV",
+      "homeUrl": "https://xingchiapi.com",
+      "docsUrl": null,
+      "statusApi": null,
+      "pricingApi": null,
+      "mirrors": [],
+      "tags": [
+        "公益站",
+        "免费额度",
+        "每日签到",
+        "积分制"
+      ],
+      "highlights": [
+        "注册送 1000 站内额度，不用绑卡",
+        "每日签到再领 300 额度，签到型续命，不是一次性试用",
+        "消耗有阶梯返利：用得越多返得越多",
+        "GPT 系列模型，含 gpt-6-astra"
+      ],
+      "endpoints": {
+        "anthropic": null,
+        "openai": null
+      },
+      "setup": {
+        "client": "OpenAI 兼容",
+        "note": "接入地址与模型清单以登录后控制台为准，本页不做猜测。",
+        "steps": [
+          "从本页邀请链接注册并登录",
+          "每天在控制台签到领 300 额度",
+          "在控制台新建 API Key，按站内说明填入客户端"
+        ],
+        "dashboardUrl": "https://xingchiapi.com/dashboard"
+      },
+      "modelsNote": "模型清单与倍率需登录后在控制台查看，站点没有公开的模型与定价接口，本页不做承诺。",
+      "register": {
+        "methods": [
+          "邮箱注册"
+        ],
+        "requirements": [
+          "注册无特殊限制，不用绑卡"
+        ]
+      },
+      "earnMore": [
+        "每日签到领 300 额度",
+        "消耗阶梯返利：用量达档位返还额度",
+        "邀请返利：被邀请人充值后，邀请人得等额站内额度（不充值则无返利）"
+      ],
+      "caveats": [
+        "额度是站内计价单位，不是美元现金，也不可提现；本页按站内额度原样显示",
+        "邀请链接为 aff：被邀请人充值时邀请人得等额站内额度，不充值也能正常免费领签到额度",
+        "第三方中转站，敏感数据慎传",
+        "2026-12-14 本人账号实测：签到 300 到账，可用余额 1300"
+      ],
+      "community": []
     }
   ]
 }
