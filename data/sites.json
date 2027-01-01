@@ -2348,6 +2348,70 @@
       "community": [
         "官方 QQ 群：894796942"
       ]
+    },
+    {
+      "id": "tokenloop",
+      "name": "TokenLoop",
+      "subtitle": "纯 Token 互助共享池 · 新用户免费领 300 共享积分，支持包月闲置额度互借",
+      "recommended": false,
+      "credits": {
+        "signup": 300,
+        "unit": "point",
+        "approx": false
+      },
+      "signupUrl": "https://tekii.cn/tokenloop/",
+      "homeUrl": "https://tekii.cn/tokenloop/",
+      "docsUrl": "https://tekii.cn/tokenloop/llms.txt",
+      "statusApi": "https://tekii.cn/tokenloop/api/public/models",
+      "mirrors": [],
+      "tags": [
+        "公益站",
+        "免费额度",
+        "积分制",
+        "Claude Code",
+        "Codex",
+        "Kimi",
+        "DeepSeek"
+      ],
+      "highlights": [
+        "纯 Token 互助共享：不充值、不卖积分、不可提现，欠费上限固定为 0（积分用完即停，不会扣成负数）",
+        "新用户免费领取 300 共享积分，打开网页或调用公开接口即可领 Key，无需强制第三方登录",
+        "兼容 Anthropic Messages（Claude Code 可直连）与 OpenAI 接口（Codex / Cursor / SDK），有 Kimi、DeepSeek、GPT 等模型"
+      ],
+      "endpoints": {
+        "anthropic": "https://tekii.cn/tokenloop",
+        "openai": "https://tekii.cn/tokenloop/v1"
+      },
+      "register": {
+        "methods": [
+          "网页直接领取",
+          "公开 API 接口领取"
+        ],
+        "requirements": [
+          "打开官网首页即可领取 300 共享积分体验钱包，无需邀请码",
+          "公开领取接口 POST /api/referral/claim（提交空 JSON）直接返回 API Key，单 IP 每 24h 限领 10 个钱包"
+        ]
+      },
+      "earnMore": [
+        "号主出借自己闲置的包月订阅额度（Kimi Code、Codex 等）给其他用户调用，约 90% 消费积分返还至号主钱包",
+        "通过钱包自带的邀请分享链接邀请新用户加入池子"
+      ],
+      "modelsNote": "模型实时状态以 statusApi（/api/public/models）为准。2027-01-01 核验可用：deepseek-v4.1-flash-1214（DeepSeek V4.1 Flash 1214）、kimi（Kimi K3.2 Flash 包月池）、gpt-6.3-astra（GPT-6.3 Codex）；gemini（Gemini 4 Neon 共享池）视号源空闲开放；glm 暂不可用，codex 高峰可能供应紧张。",
+      "setup": {
+        "client": "Claude Code / Codex / 通用客户端",
+        "note": "同时兼容 Anthropic 与 OpenAI 协议；把 llms.txt 交给本地 AI 助手可自助完成领 Key 与配置。",
+        "steps": [
+          "在官网领取钱包 Key（tl-sk- 开头）",
+          "Claude Code 设 ANTHROPIC_BASE_URL=https://tekii.cn/tokenloop，OpenAI 客户端设 Base URL=https://tekii.cn/tokenloop/v1",
+          "填入模型名（如 deepseek-v4.1-flash-1214 或 kimi）直接调用"
+        ],
+        "dashboardUrl": "https://tekii.cn/tokenloop/"
+      },
+      "caveats": [
+        "共享积分不是美元面值、不可提现；额度与在线模型随出借方号源空闲情况波动，不承诺商业 SLA",
+        "中转共享模式下提示词会经供给链路转发，请勿提交生产密钥或涉密代码",
+        "出借订阅额度涉及各厂商套餐条款，号主请自行评估并设置窗口保护上限"
+      ]
     }
   ]
 }
